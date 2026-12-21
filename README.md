@@ -1,32 +1,67 @@
-# AXIOM V1.3.0 — Atlas Edition
+# AXIOM V2.2.0 · Rose
 
-Combined V1.1.0, V1.2.0 and V1.3.0 upgrade of the standalone learning workspace. No npm install, login or paid server is required.
+Open index.html for the three learning paths. Press / or Command + K to find a lab, module or topic. The sound toggle enables interaction tones. The visual theme responds to the browser’s reduced motion preference. The trefoil is an embedded mathematical rendering. The Webb gallery needs internet or local assets. Run `bash download-images.sh` from the site folder to fetch the photographs for offline use.
 
-## Run on macOS
+## Try the new labs
 
-Extract the ZIP, open Terminal in the folder, and run:
+- In OS Studio open CPU policy comparison. Set arrival times to 0 1 and bursts to 6 2. Run from start and compare FCFS with SRTF. Check why the second process waits five ticks with FCFS and zero with SRTF. Response time counts only the wait until the first dispatch. Wait counts all time spent ready.
+- In Page replacement replay, enter 1 2 3 4 1 2 5 1 2 3 4 5. Run FIFO with three frames and then four. Faults rise from nine to ten, an example of Belady’s anomaly.
+- Search for Bayes. Keep detection and false positive rates fixed, then increase the base rate from 1% to 10%. Explain why the fraction of correct alerts rises.
+- Search for Gradient descent. Start at zero. Compare rates 0.25, 0.5 and 1 over ten updates. Look for convergence in one step and oscillation.
+- Assessment Arena includes a 30-question operating systems practice set. Notes, saved lessons and quizzes stay in your local browser.
 
-```sh
-bash download-images.sh
-python3 -m http.server 8000
+## Design and study references
+
+- [Lusion](https://lusion.co/) inspired the interactive sculpture and visual hierarchy.
+- [VisuAlgo](https://visualgo.net/en) informed playback and practice.
+- [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/) provides further reading on scheduling, concurrency and memory.
+- [W3C interaction motion](https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html) and [contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) informed the interface.
+- [MDN backdrop filter](https://developer.mozilla.org/en-US/docs/Web/CSS/backdrop-filter) describes the glass effect.
+
+## Install on your Mac
+
+Export a JSON backup in Mission Control before upgrading. The installer backs up source files in a sibling directory, including local edits to any release files it replaces. It leaves unrelated files, photographs, Git history, remotes and the existing download script alone. It does not commit or publish changes. Check local edits in GitHub Desktop before and after installation.
+
+Extract the ZIP in Downloads and run
+
+```bash
+cd "$HOME/Downloads/AXIOM-v2.2.0"
+bash install.sh "$HOME/DataScience/AXIOM"
+cd "$HOME/DataScience/AXIOM"
+python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Visit http://localhost:8000. Download script is optional: the site first tries local images then the official ESA/Webb CDN. The default quality is optimised for performance; select **Menu → Settings & image credits → Original resolution** for the full-size JPEGs of the Cosmic Cliffs and Pillars. `bash download-images.sh --standard` downloads only the smaller files. The originals are roughly 47 MB combined. The Deep Field image has a smaller native resolution; it is not upscaled. If internet access is unavailable, photography panels show an explicit fallback while the educational content continues working.
+Open [AXIOM](http://localhost:8000/). Reuse your previous browser, hostname and port for saved progress. If a server is already running, reload it. For a fresh copy, run the Python command from the extracted release folder. The HTML also opens directly in a modern browser. Local file storage varies across browsers. The update keeps the axiom-v1 storage key and reads the existing backup formats. Browser data is separate from the installer’s source backup.
 
-**Important:** Actual image binaries could not be bundled because the execution environment blocked network downloads. No AI-generated image is used. The full-size JPEG URLs come from the official image pages; the download script must be run on a network with access to the ESA CDN. See `assets/CREDITS.md`.
+## First experiments
 
-## Included
-- 23 Computer Science subjects (Genesis / Forge / Apex), 39 Data Science and 43 AI Engineering chapters; original 603 roadmap topics and stable topic IDs.
-- All eight existing interactive labs, with notes, bookmarks, previous/next lab navigation and resume action.
-- 105-node scrollable, zoomable atlas, suggested learning-order edges, search, discipline filters and direct module links. The graph's edges are curated suggestions, not hard prerequisites.
-- 24 assessment questions across the existing eight labs, track-specific and mixed sessions, answer explanations, and latest score per mode. These are practice questions, not proctored exams.
-- Sound feedback, volume, theme, local persistence and JSON backup. Audio is opt-in; there is no autoplay music.
+1. Open DSA Studio. Select Dijkstra’s algorithm and play the trace. At A, a direct trip to B costs 4. The path through C costs 2 + 1. Open Inputs and set the A–B cost to 1. Repeat and check which path wins.
+2. Choose Merge sort, open Inputs and try 1 2 3 4 5 6. Expand the comparison below the steps. Replay quicksort with the same values. Change the order and compare again. Writes count assignments to the main array only.
+3. In the Guide, read the time and space bounds. They describe the named algorithms, excluding the history kept for playback. The examples use small inputs, some simplified structures and a fixed six-vertex graph. Select Code to save a runnable Python 3 or C++17 file with the original example. Changing the trace inputs leaves the source sample unchanged.
+4. Use Play, Previous, Next, the timeline or the speed menu. With focus outside controls, Space plays or pauses and the arrow keys step. Use the focus button to enlarge the plot. On narrow screens use the DSA Studio dropdown for the lesson index.
+5. Check saves the lesson quiz outcome. The Reviewed box records a roadmap topic separately. The three companion lessons share the nearest related roadmap checkbox. Arena offers a random ten-question DSA session alongside the five subject and mixed assessments.
 
-## Progress migration
-Export a JSON backup from V1.0.0 Mission Control before changing folder or hosting URL. Import it in V1.3.0 Mission Control. V1 and V2 backup schemas are accepted. The same localStorage key (`axiom-v1`) is retained, but browser storage is tied to the origin. Keep backups; direct file URL storage behavior varies by browser.
+## Run examples locally
 
-## Verification and limits
-JavaScript syntax and Chromium DOM interaction tests passed using injected HTML and simulated localStorage because local HTTP/file navigation is blocked by the execution environment. All 105 atlas nodes, search, chapter navigation, eight lab renderings, bookmarks, notes, mixed assessment, results, settings and narrow viewport layouts were checked. Actual image downloads, audible playback, real persistent storage across reloads and GitHub hosting have not been verified. This is a single HTML app, not yet an installable PWA. The 603 topics are a curriculum outline; eight are fully developed interactive lessons.
+```bash
+python3 examples/dijkstra.py
+c++ -std=c++17 examples/dijkstra.cpp -o /tmp/axiom-dijkstra
+/tmp/axiom-dijkstra
+```
 
-## Release
-Publish the contents of this folder to your own GitHub Pages repository if desired. Do not publish without retaining attribution. No repository has been created or changed as part of this release.
+The default graph uses vertex indices 0 through 5 for A through F. Both programs print the distances 0, 3, 2, 8, 10 and 13. The full examples directory includes 37 programs in each language. Each is a teaching example with bounded inputs. The examples do not execute inside the browser.
+
+## Checks
+
+Optional tests use Node 20 or later. Run from the project root.
+
+```bash
+node tests/check.cjs
+node tests/ui-test.cjs
+```
+
+The first checks lesson and assessment metadata, generated frames, sample outputs, seeded cases and graph results. The second uses a minimal simulated DOM to exercise route and control logic. These tests do not validate actual browser layout, persistent storage, audio hardware or external image downloads. The V2.1 release recorded outputs for the 74 unchanged example files, with C++17 using g++ and Python using Python 3. The saved output fixture represents the default datasets.
+
+## Scope
+
+The 37 studio lessons cover 34 DSA roadmap entries plus three companions. Six retain an alternate original lab through the Guide. AXIOM has 62 distinct labs overall and 186 assessment questions across 603 roadmap topics. Many other roadmap entries are still outlines. This release is a static local application and has no cloud account or automatic device sync.

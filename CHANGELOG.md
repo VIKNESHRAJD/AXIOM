@@ -1,5 +1,29 @@
 # Changelog
 
+## V2.2.0 · Rose
+
+- Deep pink glass theme, new home page, interactive trefoil, gallery and global search.
+- OS Studio groups ten labs including seven new simulations with editable workloads where applicable, replay controls and side-by-side results.
+- New Bayes and gradient descent experiments. Six Arena modes include an OS assessment.
+- Expanded automated simulation checks and retained the existing progress format.
+
+## V2.1.0 · Algorithm Intelligence
+
+- Added 31 lessons and upgraded six existing DSA labs to a shared interactive studio. Original lab variants remain available.
+- Added custom inputs, timeline, playback speeds, study notes, bookmarks, comparison of five sorts and 74 downloadable Python and C++ examples.
+- Added 93 questions and a ten-question DSA practice mode. Preserved the curriculum IDs and existing storage key.
+- Added repeatable numerical checks and a simulated DOM test. Updated the installer to retain local Git data and back up affected files before replacing them.
+
+## V2.0.0 — The Computational Universe
+- Added 14 interactive Computer Science labs across Genesis, Forge and Apex; 22 labs in total.
+- Expanded assessment bank to 66 questions (54 Core, 6 Data, 6 AI).
+- Added searchable Playground with discipline and level filters and subject-scoped curriculum links.
+- Fixed mobile Atlas overflow and expanded backup validation for new assessment lengths.
+- Preserved v1 storage key, topic IDs, original labs, sound, image references and Atlas.
+- Added a source-backup installer for the existing local repository.
+
+# Changelog
+
 ## V1.3.0 — Atlas Edition
 - Combined V1.1–V1.3 upgrades: editorial split-screen home, sourced Webb observations with quality controls and download script, pointer-responsive imagery, motion preference support, refined audio and volume.
 - Interactive 105-node Knowledge Atlas with curated learning-order links, search, zoom, filter and direct chapter navigation.
