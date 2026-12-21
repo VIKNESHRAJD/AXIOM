@@ -1,4 +1,8 @@
-# AXIOM V2.2.0 · Rose
+# AXIOM V2.3.1 · Prism
+
+Use Launch 3D sorting lab on the home screen. Rotate with the visible arrow buttons, drag or keyboard. Select the 2D view button for the original plot. The purple laboratory panels use a mathematical 3D projection with per-item colours.
+
+Drag the 3D view to orbit or use arrow keys. Shift-drag pans. Select a legend item to inspect a value. Use 2D view for the original diagrams and tables. Height shows magnitude in quantitative charts. Layout depth separates items in schematic diagrams. Regression depth represents signed residual.
 
 Open index.html for the three learning paths. Press / or Command + K to find a lab, module or topic. The sound toggle enables interaction tones. The visual theme responds to the browser’s reduced motion preference. The trefoil is an embedded mathematical rendering. The Webb gallery needs internet or local assets. Run `bash download-images.sh` from the site folder to fetch the photographs for offline use.
 
@@ -25,7 +29,7 @@ Export a JSON backup in Mission Control before upgrading. The installer backs up
 Extract the ZIP in Downloads and run
 
 ```bash
-cd "$HOME/Downloads/AXIOM-v2.2.0"
+cd "$HOME/Downloads/AXIOM-v2.3.1"
 bash install.sh "$HOME/DataScience/AXIOM"
 cd "$HOME/DataScience/AXIOM"
 python3 -m http.server 8000 --bind 127.0.0.1

@@ -1,5 +1,15 @@
 # Changelog
 
+## V2.3.1 · PRISM repair
+
+- New versioned homepage with direct sorting and regression launch buttons.
+- Visible rotation buttons, keyboard isolation and reliable fallback diagrams.
+- Improved network, gate, disk, complexity and interval visuals.
+
+## V2.3.0 · PRISM
+
+Interactive projected 3D views, camera controls, coloured legends and selectable objects across the lab workspace.
+
 ## V2.2.0 · Rose
 
 - Deep pink glass theme, new home page, interactive trefoil, gallery and global search.
