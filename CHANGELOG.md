@@ -1,5 +1,12 @@
 # Changelog
 
+## V3.0.0 · NEXUS
+
+- Combined PRISM, NEXUS, CHRONOS, FORGE, KERNEL and VECTOR in a single release.
+- Added a responsive laboratory, a focus view, seven new exercises and a common replay engine with trace navigation, step data and breakpoints.
+- Added the editable Forge runner and lab-to-code transfer. JavaScript ran in browser tests. Python, SQL and C++ integrations require external runtime validation.
+- Preserved the original course home at #/home, legacy routes, quizzes and the axiom-v1 progress key.
+
 ## V2.3.1 · PRISM repair
 
 - New versioned homepage with direct sorting and regression launch buttons.

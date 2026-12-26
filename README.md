@@ -1,10 +1,36 @@
-# AXIOM V2.3.1 · Prism
+# AXIOM V3.0.0 · NEXUS
 
-Use Launch 3D sorting lab on the home screen. Rotate with the visible arrow buttons, drag or keyboard. Select the 2D view button for the original plot. The purple laboratory panels use a mathematical 3D projection with per-item colours.
+One release based on PRISM commit 93aaf2f. Open index.html to start. The root opens the integrated workspace. Existing #/home and lesson links still work. Use Courses for your previous home page, progress and three learning paths. The selector beside the title switches experiments. Focus mode hides secondary controls. The workspace has a fixed dark theme. Course pages retain their theme switch.
+
+## A first experiment
+
+1. Open Vector and choose Gradient descent. Move the rate to 0.85, then press Restart. The height and colour represent loss. The yellow marker tracks the current position. Drag to rotate, Shift-drag to pan or switch to a 2D overhead view. The point and path are overlaid so they stay visible behind hills.
+2. Select Trace and tick a breakpoint. Play, step back and inspect the step data. Adjusting inputs recalculates the trace at the current step. Restart to return to step zero.
+3. Select Controls → Open calculation in Forge. Run the generated JavaScript with the current inputs. It computes the same step and compares it with the saved output. Try a different input. Return with the button above the editor. Code edits do not alter the simulation.
+4. In Chronos, compare Bubble and Selection on 1 2 3 4. A step is a logical action, not elapsed CPU time. The shorter trace holds its final state. In Kernel, compare the schedulers on bursts 6 2 at quantum 2, then try Packet transmission and CPU cache.
+5. In Vector, try a singular matrix or compare the histogram of means at sample sizes 1 and 64 using the same seed. The histogram uses nearest 0.05 bins, with half-width end bins.
+
+## Execution and limitations
+
+JavaScript works locally. Python uses Pyodide 0.27.7 and SQL uses sql.js 1.13.0 from jsDelivr. Educational C++ uses the JSCPP interpreter from its project site. Those three require internet and were not verified end to end here. They may be blocked by browser or network policies. Use Save source to keep a program before leaving Forge. Only run trusted code. Each run uses a new sandboxed frame and worker with a 45-second setup limit and a four-second execution limit. Output is capped. There is no hard memory quota. No login or paid backend is required.
+
+Seven new experiments have replay, operation breakpoints, numerical readouts and quizzes. The Trace tab follows instrumented operations and is not a debugger for arbitrary user code. Existing PRISM lessons retain their original controls. The longer topic catalogue remains a development plan.
+
+## Verification
+
+From the extracted release directory run `node tests/nexus.cjs`, `node tests/check.cjs` and `node tests/ui-test.cjs`. For the browser smoke test use a disposable local copy. Run `python3 tests/browser-check.py` and open the generated file. The browser console records PASS or FAIL for each experiment, Forge results and the loop timeout. Never deploy the test copy.
+
+## Updating the Mac project
+
+Start on the clean main branch. Check `git status --short`, `git fetch origin` and `git merge --ff-only origin/main`. Run the installer below. It updates only index.html, README.md and CHANGELOG.md and checks for the expected PRISM base. The zip includes the test suite separately. The installer leaves existing examples/ and tests/ untouched. Review `git diff --stat` before staging those three files. If you want to undo the installation before committing, copy the same three files back from the backup directory printed by the installer. Use a revert commit for an already published change. Keep the existing Pages workflow and never force push.
+
+## PRISM features retained
+
+Choose Prism in the workspace to open 3D sorting. Rotate with the visible arrow buttons, drag or keyboard. Select the 2D view button for the original plot. The purple laboratory panels use a mathematical 3D projection with per-item colours.
 
 Drag the 3D view to orbit or use arrow keys. Shift-drag pans. Select a legend item to inspect a value. Use 2D view for the original diagrams and tables. Height shows magnitude in quantitative charts. Layout depth separates items in schematic diagrams. Regression depth represents signed residual.
 
-Open index.html for the three learning paths. Press / or Command + K to find a lab, module or topic. The sound toggle enables interaction tones. The visual theme responds to the browser’s reduced motion preference. The trefoil is an embedded mathematical rendering. The Webb gallery needs internet or local assets. Run `bash download-images.sh` from the site folder to fetch the photographs for offline use.
+Select Courses to open the three learning paths. Press / or Command + K to find a lab, module or topic. The sound toggle enables interaction tones. The visual theme responds to the browser’s reduced motion preference. The trefoil is an embedded mathematical rendering. The Webb gallery needs internet or local assets. Run `bash download-images.sh` from the site folder to fetch the photographs for offline use.
 
 ## Try the new labs
 
@@ -29,7 +55,7 @@ Export a JSON backup in Mission Control before upgrading. The installer backs up
 Extract the ZIP in Downloads and run
 
 ```bash
-cd "$HOME/Downloads/AXIOM-v2.3.1"
+cd "$HOME/Downloads/AXIOM-v3.0.0"
 bash install.sh "$HOME/DataScience/AXIOM"
 cd "$HOME/DataScience/AXIOM"
 python3 -m http.server 8000 --bind 127.0.0.1
@@ -53,7 +79,7 @@ c++ -std=c++17 examples/dijkstra.cpp -o /tmp/axiom-dijkstra
 /tmp/axiom-dijkstra
 ```
 
-The default graph uses vertex indices 0 through 5 for A through F. Both programs print the distances 0, 3, 2, 8, 10 and 13. The full examples directory includes 37 programs in each language. Each is a teaching example with bounded inputs. The examples do not execute inside the browser.
+The default graph uses vertex indices 0 through 5 for A through F. Both programs print the distances 0, 3, 2, 8, 10 and 13. The full examples directory includes 37 programs in each language. Each is a teaching example with bounded inputs. These standalone files are separate from Forge. Full C++17 examples may exceed the teaching interpreter’s capabilities.
 
 ## Checks
 
@@ -68,4 +94,4 @@ The first checks lesson and assessment metadata, generated frames, sample output
 
 ## Scope
 
-The 37 studio lessons cover 34 DSA roadmap entries plus three companions. Six retain an alternate original lab through the Guide. AXIOM has 62 distinct labs overall and 186 assessment questions across 603 roadmap topics. Many other roadmap entries are still outlines. This release is a static local application and has no cloud account or automatic device sync.
+The 37 studio lessons cover 34 DSA roadmap entries plus three companions. Six retain an alternate original lab through the Guide. The original PRISM catalogue has 62 labs and 186 assessment questions across 603 roadmap topics. Many other roadmap entries are still outlines. This release is a static local application and has no cloud account or automatic device sync.
