@@ -1,3 +1,9 @@
+# AXIOM V3.1.0 · Observatory and Synapse
+
+Open the root page for the sample data or import local CSV/JSON. Pick X and Y and a separate 0/1 column, then choose Train classifier. Data is held in memory until reload. The model fits binary logistic regression by full-batch gradient descent. Accuracy is illustrative, with an ordered holdout. For large datasets playback can slow down because each frame recomputes the trace. The installer expects the V3.0.0 files and updates only the website, README and changelog.
+
+## Earlier release notes
+
 # AXIOM V3.0.0 · NEXUS
 
 One release based on PRISM commit 93aaf2f. Open index.html to start. The root opens the integrated workspace. Existing #/home and lesson links still work. Use Courses for your previous home page, progress and three learning paths. The selector beside the title switches experiments. Focus mode hides secondary controls. The workspace has a fixed dark theme. Course pages retain their theme switch.
@@ -22,7 +28,7 @@ From the extracted release directory run `node tests/nexus.cjs`, `node tests/che
 
 ## Updating the Mac project
 
-Start on the clean main branch. Check `git status --short`, `git fetch origin` and `git merge --ff-only origin/main`. Run the installer below. It updates only index.html, README.md and CHANGELOG.md and checks for the expected PRISM base. The zip includes the test suite separately. The installer leaves existing examples/ and tests/ untouched. Review `git diff --stat` before staging those three files. If you want to undo the installation before committing, copy the same three files back from the backup directory printed by the installer. Use a revert commit for an already published change. Keep the existing Pages workflow and never force push.
+Start on the clean main branch. Check `git status --short`, `git fetch origin` and `git merge --ff-only origin/main`. Run the installer below. It updates only index.html, README.md and CHANGELOG.md and checks for the expected NEXUS base. The zip includes the test suite separately. The installer leaves existing examples/ and tests/ untouched. Review `git diff --stat` before staging those three files. If you want to undo the installation before committing, copy the same three files back from the backup directory printed by the installer. Use a revert commit for an already published change. Keep the existing Pages workflow and never force push.
 
 ## PRISM features retained
 
@@ -55,7 +61,7 @@ Export a JSON backup in Mission Control before upgrading. The installer backs up
 Extract the ZIP in Downloads and run
 
 ```bash
-cd "$HOME/Downloads/AXIOM-v3.0.0"
+cd "$HOME/Downloads/AXIOM-v3.1.0"
 bash install.sh "$HOME/DataScience/AXIOM"
 cd "$HOME/DataScience/AXIOM"
 python3 -m http.server 8000 --bind 127.0.0.1
