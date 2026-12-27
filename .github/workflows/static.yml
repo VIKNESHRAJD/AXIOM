@@ -27,7 +27,7 @@ jobs:
           cp LICENSE THIRD_PARTY_NOTICES.md site/
           cp -R docs/compiler43 site/
           for image in assets/*-original.jpg; do if test -f "$image"; then cp "$image" site/assets/; fi; done
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
   deploy:
