@@ -1,3 +1,21 @@
+# AXIOM V4.3.0 · COMPILER
+
+Open index.html or #/nexus/compiler. Choose Python or C++, then run Sum, Factorial or Fibonacci. Use small nonnegative integers. Edit input and expected output, then run with Ctrl/Command + Enter. Blank expected output skips comparison. The last eight runs are kept in memory until you leave Studio.
+
+## Variable replay
+
+Place # @watch i total (Python) or // @watch i total (C++) on its own line inside a loop after both variables are initialized. Replay shows scalar snapshots after execution. C++ requires cout and endl in scope. Watchpoints print extra lines with the reserved prefix @@AX43. Keep normal output on separate lines. Output and time limits also apply to trace data.
+
+Studio uses bundled Skulpt and JSCPP interpreters. They implement language subsets. Native compilers, arbitrary imports, raw memory inspection and live breakpoints are outside this release. Run only trusted examples. Forge remains available separately.
+
+## Contributing
+
+See docs/compiler43/CONTRIBUTING.md and the bundled runtime notices in that directory. Run the included Node tests from the extracted archive with
+
+    for t in tests/*.cjs; do node "$t" || exit 1; done
+
+The installer updates the website and documentation, adds the compiler tests and notices, and backs up the previous site. The archive includes the prior test suite.
+
 # AXIOM V4.2.1 · Pulse correction
 
 Open Singularity → Pulse. All three answers are now shuffled separately from the prompt. Scoring and review use the correct answer. Earlier Pulse results are unreliable and retained separately in browser storage. Other progress is unchanged. Supports stock V4.1.0 and V4.2.0.

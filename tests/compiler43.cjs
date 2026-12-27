@@ -1,0 +1,7 @@
+const assert=require('node:assert/strict'),s=require('node:fs').readFileSync('index.html','utf8')
+const [watch,parse]=Function(s.slice(s.indexOf('function watch43('),s.indexOf('function nxForge('))+';return [watch43,parse43]')()
+assert.equal(watch('x = 1\n# @watch x','Python'),'x = 1\nprint("@@AX43 2", "x=", x)')
+assert.equal(watch('    // @watch i total','C++'),'    cout << "@@AX43 1" << " i= " << i << " total= " << total << endl;')
+assert.equal(watch('# @watch f()','Python'),'# @watch f()')
+assert.deepEqual(parse('@@AX43 3 i= 1 total= 1\n15\n'),{frames:[{line:3,vars:'i= 1 total= 1'}],out:'15'})
+console.log('Compiler trace tests passed')
