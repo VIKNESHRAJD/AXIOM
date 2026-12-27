@@ -1,3 +1,9 @@
+# AXIOM V3.3.0 · CORTEX
+
+Daily revision opens at the root. Choose a track and a 5, 10 or 15 question goal. Each unique question counts once per local calendar day. Arena attempts count too. The streak includes yesterday until today ends. Review intervals are 1/3/7/14/30 days. Misses restart the sequence. Lesson bookmarks and passed labs influence new question order. Data stays in this browser. Installer requires V3.2.0.
+
+## Historical notes
+
 # AXIOM V3.2.0 · Sandbox
 
 The root opens Model comparison. Choose Rings, XOR or Clusters and press Train. Add points to either view, export CSV or transfer to Observatory. This is a synthetic dataset lab. Results are illustrative. Edits are temporary. The installer expects V3.1.0.
@@ -67,7 +73,7 @@ Export a JSON backup in Mission Control before upgrading. The installer backs up
 Extract the ZIP in Downloads and run
 
 ```bash
-cd "$HOME/Downloads/AXIOM-v3.2.0"
+cd "$HOME/Downloads/AXIOM-v3.3.0"
 bash install.sh "$HOME/DataScience/AXIOM"
 cd "$HOME/DataScience/AXIOM"
 python3 -m http.server 8000 --bind 127.0.0.1
