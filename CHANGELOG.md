@@ -1,3 +1,7 @@
+# AXIOM V4.1.0 · PULSE
+
+Select Pulse in Singularity. Each track offers six scored questions with shuffled answers. Missed items stay in the local review queue until corrected. Five recent completed rounds are saved per track. Incomplete rounds retain answered items but no score. Install over V4.0.0.
+
 # AXIOM V4.0.0 · SINGULARITY
 
 Open index.html or #/nexus/singularity. Drag the curriculum sphere or use the path and module menus. Trace small integer pseudocode programs (500 instructions maximum). Compare adjacent-swap insertion and bubble sorts by comparisons. Build a network with three new presets using Neuron. Dashboard reads course progress, preferred track and latest self-rated interview result from this browser. Interview answers are not saved. Installer requires V3.9.0.
