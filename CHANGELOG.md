@@ -1,3 +1,7 @@
+# AXIOM V3.9.0 · ORBIT
+
+Open Orbit for four interactive systems simulations. Compare two fixed network paths, step through an accumulator program, replay FIFO and LRU page references, and compare round robin with FCFS. These simplified models omit network queues, pipelining and context switch overhead. Installer expects V3.8.0.
+
 # AXIOM V3.8.0 · MATRIX
 
 Explore a 6×6 binary input with 3×3 CNN filters, compare RNN, LSTM and GRU scalar recurrences on shared inputs and inspect single-head self-attention with editable vectors. These are forward-pass experiments using illustrative parameters. No model downloads. Reset lab restores all MATRIX inputs. Installer expects V3.7.0.
