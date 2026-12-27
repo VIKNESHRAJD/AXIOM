@@ -1,3 +1,9 @@
+# AXIOM V3.6.0 · NEURON
+
+Open the root for a rotating 3D network. Choose XOR, AND or OR. Adjust 1–3 hidden layers with 1–8 tanh units each. Changing architecture or gate resets training. Step through Forward, Backpropagate and Apply update or train for 500 epochs at a time. Select the example and connection to inspect. Scores use all four training rows and are not validation accuracy. Session weights reset on exit. Includes multilingual Arena and Webb images. Installer accepts V3.4.0 or V3.5.0.
+
+## Older release notes
+
 # AXIOM V3.5.0 · Multilingual Arena and Webb gallery
 
 Open index.html. Arena defaults to Python, with separate drafts and best scores per challenge and language. Python uses Skulpt, a Python 3 subset. C++ uses JSCPP with arrays, loops and standard input. It does not support the full C++ standard library. Both interpreters and the standard Webb photographs are embedded for offline use. Forge Python still uses Pyodide online. Use trusted code only.
