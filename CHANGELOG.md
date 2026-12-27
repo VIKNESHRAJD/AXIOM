@@ -1,3 +1,9 @@
+# AXIOM V3.2.0 · Sandbox
+
+The root opens Model comparison. Choose Rings, XOR or Clusters and press Train. Add points to either view, export CSV or transfer to Observatory. This is a synthetic dataset lab. Results are illustrative. Edits are temporary. The installer expects V3.1.0.
+
+## Previous notes
+
 # AXIOM V3.1.0 · Observatory and Synapse
 
 Open the root page for the sample data or import local CSV/JSON. Pick X and Y and a separate 0/1 column, then choose Train classifier. Data is held in memory until reload. The model fits binary logistic regression by full-batch gradient descent. Accuracy is illustrative, with an ordered holdout. For large datasets playback can slow down because each frame recomputes the trace. The installer expects the V3.0.0 files and updates only the website, README and changelog.
