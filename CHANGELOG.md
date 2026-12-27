@@ -1,3 +1,7 @@
+# AXIOM V4.2.0 · HELIX
+
+Quantum now plots intervals using computed standard error. Helix adds animated forward signals and backward gradients to the logic gate trainer. Gold dots scale with absolute mean gradient. The surface samples 225 combinations around the inspected parameter pair with other weights fixed. Choose a point to inspect it. Install over stock V4.0.0 or V4.1.0.
+
 # AXIOM V4.1.0 · PULSE
 
 Select Pulse in Singularity. Each track offers six scored questions with shuffled answers. Missed items stay in the local review queue until corrected. Five recent completed rounds are saved per track. Incomplete rounds retain answered items but no score. Install over V4.0.0.
