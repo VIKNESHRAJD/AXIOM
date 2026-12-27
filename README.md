@@ -1,3 +1,7 @@
+# AXIOM V4.0.0 · SINGULARITY
+
+Open index.html or #/nexus/singularity. Drag the curriculum sphere or use the path and module menus. Trace small integer pseudocode programs (500 instructions maximum). Compare adjacent-swap insertion and bubble sorts by comparisons. Build a network with three new presets using Neuron. Dashboard reads course progress, preferred track and latest self-rated interview result from this browser. Interview answers are not saved. Installer requires V3.9.0.
+
 # AXIOM V3.9.0 · ORBIT
 
 Open Orbit for four interactive systems simulations. Compare two fixed network paths, step through an accumulator program, replay FIFO and LRU page references, and compare round robin with FCFS. These simplified models omit network queues, pipelining and context switch overhead. Installer expects V3.8.0.
