@@ -1,3 +1,7 @@
+# AXIOM V4.4.0 — SCHOLAR (candidate)
+
+Introduce a local seven-day study planner for all three learning paths, shared curriculum review checkboxes, six practical projects with criteria, notes, and a downloadable worksheet that omits private notes. Existing simulations and runtimes are unchanged.
+
 # AXIOM V4.3.3 — EVIDENCE (candidate)
 
 Add curriculum and quiz contract checks, keyboard route focus and current navigation semantics, a standalone size budget, byte-level archive verification, and browser timing reports. Preserve existing content, runtimes and progress.

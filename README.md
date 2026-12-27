@@ -7,7 +7,7 @@
 
 [Live site](https://vikneshrajd.github.io/AXIOM/) · [First experiment](docs/GUIDE.md) · [Contribute](CONTRIBUTING.md) · [Build notes](docs/RELEASE.md)
 
-This source distribution is **4.3.3** (maintenance candidate until reviewed and tagged). The hosted version can differ. Check the version in the header or browser title.
+This source distribution is **4.4.0** (SCHOLAR candidate until reviewed and tagged). The hosted version can differ. Check the version in the header or browser title.
 
 ![Three rotating course paths in the AXIOM learning universe](docs/screens/universe.png)
 
@@ -69,3 +69,7 @@ flowchart LR
 Maintained by [VIKNESHRAJD](https://github.com/VIKNESHRAJD). See [governance](GOVERNANCE.md) and [community standards](CODE_OF_CONDUCT.md). Cite the software using [CITATION.cff](CITATION.cff) and include the exact commit, module and experiment settings.
 
 Original AXIOM work is provided under [MIT](LICENSE). Keep the [third-party notices](THIRD_PARTY_NOTICES.md), [asset credits](assets/CREDITS.md) and embedded notices. Review [dependency provenance](docs/DEPENDENCIES.md) before redistributing a modified build.
+
+## Scholar study workspace
+
+Open Scholar from Home, the menu or the laboratory footer. Choose a path and an estimated daily study budget, generate seven dates, then review suggested topics and record experiments in the project studio. Your local curriculum checkboxes are shared with the existing course pages. Export a Markdown worksheet for classroom use; private notes are deliberately omitted. See [Scholar guide](docs/SCHOLAR.md).

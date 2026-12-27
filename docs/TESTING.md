@@ -40,3 +40,7 @@ Run `python3 scripts/check.py` to validate curriculum IDs, chapter group structu
 After committing, run `python3 scripts/package.py` and `python3 scripts/verify_release.py`. The latter validates checksums, archive membership, file modes, exact bytes from HEAD and the 18 MiB standalone HTML budget; it produces dist/EVIDENCE.json. Browser CI records startup and scenario elapsed time in separate JSON artifacts by engine and viewport. Measurements depend on the runner, hardware and cache; do not interpret them as a performance improvement without a controlled comparison.
 
 The new browser case checks skip-to-main, route announcements, heading focus transfer, active navigation and focus-mode accessibility states. The full WCAG, screen-reader and individual lesson accuracy audits remain outstanding.
+
+## SCHOLAR 4.4.0
+
+The pure planner tests exercise all three paths and four study budgets, date rollover, repeat-generation stability, unique topic allocation, project self-checks, backup normalization and worksheet privacy. The browser suite checks study plan generation, shared checkbox progress, experiment-note persistence and reopening Scholar at each tested viewport.
