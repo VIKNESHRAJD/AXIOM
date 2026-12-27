@@ -1,3 +1,9 @@
+# AXIOM V3.8.0 · MATRIX
+
+Explore a 6×6 binary input with 3×3 CNN filters, compare RNN, LSTM and GRU scalar recurrences on shared inputs and inspect single-head self-attention with editable vectors. These are forward-pass experiments using illustrative parameters. No model downloads. Reset lab restores all MATRIX inputs. Installer expects V3.7.0.
+
+## Earlier release notes
+
 # AXIOM V3.7.0 · QUANTUM
 
 Select a projection by clicking the PCA graph. The 70 samples use a seeded Gaussian generator. Normal interval probability uses composite Simpson integration. Confidence intervals simulate normal means with known population SD, with dynamic horizontal scaling. Use the Width readout to compare precision. The installer requires V3.6.0.
