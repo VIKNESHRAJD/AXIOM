@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the exact AXIOM build and module used in your work."
+title: "AXIOM — Interactive computing laboratories"
+authors:
+  - name: "VIKNESHRAJD"
+    website: "https://github.com/VIKNESHRAJD"
+version: "4.3.0+open"
+type: software
+repository-code: "https://github.com/VIKNESHRAJD/AXIOM"
+license: MIT

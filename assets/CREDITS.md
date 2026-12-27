@@ -8,4 +8,4 @@ All referenced photographs are genuine processed near-infrared telescope observa
 | Pillars of Creation | 8423 × 14589 | https://esawebb.org/images/weic2216b/ — NASA, ESA, CSA, STScI; J. DePasquale, A. Koekemoer, A. Pagan (STScI) |
 | Webb’s First Deep Field | 4537 × 4630 | https://esawebb.org/images/weic2209a/ — NASA, ESA, CSA, STScI |
 
-Usage policy: https://esawebb.org/copyright/ . Retain credits and do not imply endorsement. Images are not included in this ZIP due to network restrictions; use the supplied download script or the source pages.
+Usage policy: https://esawebb.org/copyright/ . Retain credits and do not imply endorsement. The three standard JPEGs are embedded in index.html. Original resolution requires separate assets or network access.

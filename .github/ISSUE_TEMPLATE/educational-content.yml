@@ -1,0 +1,48 @@
+{
+  "name": "Learning content correction",
+  "description": "Identify misleading lesson material",
+  "labels": [
+    "educational-content"
+  ],
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "Use synthetic examples. Do not include progress backups, personal details, credentials or security findings."
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "context",
+      "attributes": {
+        "label": "Where did this happen?",
+        "description": "Include the AXIOM version, module and online or offline mode."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "details",
+      "attributes": {
+        "label": "Details",
+        "description": "Which statement or answer needs correction? Include reasoning and a reference if available."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "evidence",
+      "attributes": {
+        "label": "Additional evidence",
+        "description": "Optional redacted screenshots or public references."
+      },
+      "validations": {
+        "required": false
+      }
+    }
+  ]
+}

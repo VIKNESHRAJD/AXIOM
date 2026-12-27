@@ -1,0 +1,48 @@
+{
+  "name": "Browser compatibility",
+  "description": "Compare the same task across browsers",
+  "labels": [
+    "compatibility"
+  ],
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "Use synthetic examples. Do not include progress backups, personal details, credentials or security findings."
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "context",
+      "attributes": {
+        "label": "Where did this happen?",
+        "description": "Include the AXIOM version, module and online or offline mode."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "details",
+      "attributes": {
+        "label": "Details",
+        "description": "List engine versions, viewport, route and where the behavior differs."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "evidence",
+      "attributes": {
+        "label": "Additional evidence",
+        "description": "Optional redacted screenshots or public references."
+      },
+      "validations": {
+        "required": false
+      }
+    }
+  ]
+}

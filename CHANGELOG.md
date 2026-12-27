@@ -1,3 +1,7 @@
+# AXIOM V4.3.0 — OPEN (4.3.0+open)
+
+Added reproducible source assembly, guarded storage reads, keyboard focus and announcements, a numerical confidence-interval table, community guides and release automation. Preserves the prior COMPILER build and Pulse correction. See [release notes](docs/RELEASE.md).
+
 # AXIOM V4.3.0 · COMPILER
 
 Open index.html or #/nexus/compiler. Choose Python or C++, then run Sum, Factorial or Fibonacci. Use small nonnegative integers. Edit input and expected output, then run with Ctrl/Command + Enter. Blank expected output skips comparison. The last eight runs are kept in memory until you leave Studio.

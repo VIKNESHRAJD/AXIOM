@@ -1,0 +1,48 @@
+{
+  "name": "Performance problem",
+  "description": "Describe a slow interaction",
+  "labels": [
+    "performance"
+  ],
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "Use synthetic examples. Do not include progress backups, personal details, credentials or security findings."
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "context",
+      "attributes": {
+        "label": "Where did this happen?",
+        "description": "Include the AXIOM version, module and online or offline mode."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "details",
+      "attributes": {
+        "label": "Details",
+        "description": "Include device class, workload, timing method, repeated observations and expected response."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "evidence",
+      "attributes": {
+        "label": "Additional evidence",
+        "description": "Optional redacted screenshots or public references."
+      },
+      "validations": {
+        "required": false
+      }
+    }
+  ]
+}

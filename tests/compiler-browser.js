@@ -10,10 +10,10 @@
  let log=q('#nxlog').textContent
  if(!log.startsWith(['15','720','21','3'][i]+'\n')||!log.includes(i===3?'Output differs':'Test passed'))throw Error(log)
  let scrub=q('#scrub43');scrub.value=scrub.max;scrub.oninput({target:scrub})
- console.error(lang,i,q('#memory43').textContent)
+ console.log(lang,i,q('#memory43').textContent)
  }
  click('#history43 button:nth-child(2)')
  if(q('#nxstdin').value!=='8')throw Error('restore')
  }
- console.error('All runs passed')
+ console.log('All runs passed')
 })()

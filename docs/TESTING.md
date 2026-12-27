@@ -1,0 +1,34 @@
+# QA record · OPEN
+
+Tests were run on a Linux build host using Node 24 and Qt WebEngine from Slicer 5.12.4. The graphical harness loaded the local generated HTML with the browser scenario appended in a disposable copy. Browser runs used the embedded Chromium engine, not branded Chrome. Some cases used a clean initial state with seeded progress, others used the harness profile. No learner data was used.
+
+| Actual exercise | Observed result |
+|---|---|
+| Startup and hash navigation across three tracks, Progress, Singularity, Quantum, bad route, Helix and Compiler | Passed at 390, 820 and 1440 CSS px wide, height 950. No document-width overflow on checked routes. |
+| Stored topic toggles, valid legacy fixture and malformed JSON reload | Checkbox writes persisted. A stored note and completion flag survived startup. Invalid JSON remained unchanged after reload with a warning. |
+| Pulse bank | All three paths passed. For six prompts per track the browser tried two distractors then the correct text. Three distinct choices, no question as option, correct highlight, running score, retry and empty queue checked. The shuffle is exercised, not statistically certified. |
+| Quantum and HELIX | Default 37/40, resample 39/40, 100 intervals then reset to 40. All tested plotted coordinates finite. Table had 40 rows and three misses. Forward, backward, update and surface controls exercised. |
+| Compiler | Sum 15, factorial 720 and Fibonacci 21 in both runtimes. Input 4 returned 3 against expected 99 in each. Restore brought back input 8. Eight runs passed. |
+| Core suite | See [captured output](results.txt) for individual test names and numerical checks. |
+
+## Reproduce
+
+Run python3 scripts/check.py from the root. This compares the generated HTML, checks the inventory, checks local Markdown file links, parses structural HTML invariants, runs Node syntax checks and executes tests/*.cjs. The HTML guard is targeted, not a W3C certification. Model checks include gradients, seeded statistics, sorting, operating systems and attention. DOM stubs do not prove rendering.
+
+For real engines use a new environment. On macOS with Python 3.12 installed:
+
+```sh
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install playwright==1.51.0
+python -m playwright install chromium firefox webkit
+for engine in chromium firefox webkit; do python tests/browser.py "$engine" || exit 1; done
+```
+
+The runner serves loopback, disables network after startup, checks local state and calls the browser scenarios. Close any unrelated local server if diagnosing origin-specific failures. Run these destructive fixtures only in a disposable profile. CI uses the same browser runner. Screenshots in this project were taken from the running application, not external illustrations.
+
+**Pending**: Playwright-managed Chromium, Firefox, WebKit, the explicit offline-network toggle in that runner, hosted workflows, ESLint CI, physical devices, assistive technologies and a full WCAG audit. The local host lacked Playwright browser binaries. File-based execution of embedded features succeeded. No claim of formal WCAG compliance or production uptime is made.
+
+## Manual accessibility checks
+
+Tab to Skip to workspace, activate it and reach the first lab control without a mouse. Check that focus remains visible on glass panels, text still wraps at 200% zoom, and the display tolerates 320 CSS pixels. With VoiceOver or NVDA confirm a route announcement, answer explanation, the interval table header relationships and coverage words. Select reduced motion and check initial map motion. Record failures using the accessibility form. Check color contrast against the actual composited background.

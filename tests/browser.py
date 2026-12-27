@@ -1,0 +1,43 @@
+"""Run on a loopback origin with an isolated profile. No production data."""
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+from threading import Thread
+from functools import partial
+import sys
+
+root = Path(__file__).resolve().parents[1]
+server = ThreadingHTTPServer(('127.0.0.1',0),partial(SimpleHTTPRequestHandler,directory=str(root)))
+Thread(target=server.serve_forever,daemon=True).start()
+url = 'http://127.0.0.1:%d/' % server.server_port
+with sync_playwright() as api:
+    engine = sys.argv[1] if len(sys.argv)>1 else 'chromium'
+    browser = getattr(api,engine).launch()
+    for width in (390,820,1440):
+        ctx = browser.new_context(viewport={'width':width,'height':940},reduced_motion='reduce')
+        page = ctx.new_page()
+        errors = []
+        page.on('pageerror',lambda e:errors.append(str(e)))
+        page.goto(url)
+        page.evaluate("""localStorage.setItem('axiom-v1',JSON.stringify({done:{kept:true},notes:{old:'saved'}}))""")
+        page.reload()
+        assert page.evaluate("state.notes.old==='saved' && state.done.kept")
+        ctx.set_offline(True)
+        page.add_script_tag(content=(root/'tests/open-browser.js').read_text())
+        assert page.evaluate('openSuite()')
+        ctx.set_offline(False)
+        page.reload()
+        assert page.evaluate("Object.keys(state.done).length>=4")
+        if width==1440:
+            for name,path in [('pulse','singularity'),('helix','helix'),('compiler','compiler')]:
+                page.goto(url+'?suite='+name+'#/nexus/'+path)
+                page.evaluate((root/f'tests/{name}-browser.js').read_text())
+            page.evaluate("localStorage.setItem('axiom-v1','{broken')")
+            page.reload()
+            assert page.locator('#storageOpen').is_visible()
+            assert page.evaluate("localStorage.getItem('axiom-v1')")=='{broken'
+        assert not errors,errors
+        ctx.close()
+        print(engine,width,'PASS')
+    browser.close()
+server.shutdown()
