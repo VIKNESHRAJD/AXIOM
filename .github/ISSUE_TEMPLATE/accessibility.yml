@@ -1,0 +1,48 @@
+{
+  "name": "Accessibility barrier",
+  "description": "Report a barrier to using AXIOM",
+  "labels": [
+    "accessibility"
+  ],
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "Use synthetic examples. Do not include progress backups, personal details, credentials or security findings."
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "context",
+      "attributes": {
+        "label": "Where did this happen?",
+        "description": "Include the AXIOM version, module and online or offline mode."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "details",
+      "attributes": {
+        "label": "Details",
+        "description": "Which control, keyboard sequence or assistive technology was affected? No medical details needed."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "evidence",
+      "attributes": {
+        "label": "Additional evidence",
+        "description": "Optional redacted screenshots or public references."
+      },
+      "validations": {
+        "required": false
+      }
+    }
+  ]
+}

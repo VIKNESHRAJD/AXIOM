@@ -1,0 +1,34 @@
+// Use an isolated, disposable profile only.
+async function openSuite(){
+ const assert=(v,msg)=>{if(!v)throw Error(msg)}
+ const q=s=>document.querySelector(s)
+ const route=async path=>{
+   location.hash='/'+path
+   await new Promise(resolve=>setTimeout(resolve,120))
+   assert(q('#app').textContent.length>10,path)
+   assert(document.documentElement.scrollWidth<=innerWidth+3,'Overflow '+path+' '+document.documentElement.scrollWidth)
+ }
+ assert(q('#nxrun'),'Startup')
+ for(let path of ['core','data','ai']){
+   await route(path)
+   let box=q('[data-topic]');assert(box,'Missing topic')
+   let id=box.dataset.topic,prev=box.checked;box.click()
+   assert(JSON.parse(localStorage.getItem('axiom-v1')).done[id]!==prev,'Saved checkbox')
+ }
+ await route('progress');await route('nexus/singularity')
+ assert(q('#start41'),'Pulse route')
+ await route('nexus/quantum')
+ q('[data-mode37="2"]').click()
+ assert(q('.nxread').textContent.includes('92.50%'),'CI')
+ assert(q('#qcanvas').getAttribute('aria-label').includes('37'),'CI equivalent')
+ const cells=[...document.querySelectorAll('#intervalOpen tbody td:last-child')]
+ assert(cells.length===40&&cells.filter(c=>c.textContent==='No').length===3,'Interval table')
+ await route('not-a-route')
+ assert(q('#app').textContent.includes('Page not found'),'Missing route')
+ await route('nexus/helix')
+ assert(q('#land42'),'Landscape')
+ await route('nexus/compiler')
+ assert(q('.nxeditor textarea').getAttribute('aria-label'),'Accessible name')
+ console.log('OPEN checks complete')
+ return true
+}

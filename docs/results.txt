@@ -1,0 +1,92 @@
+index.html 16330115 bytes c2f4d4f810670529c7826acd391212b9afe07033048c7910bdd2a3581198dae4
+tests/arena.cjs
+60 cases passed
+tests/check.cjs
+540 projected frames, rotation, zoom, selection, 2D toggle and expand passed.
+OS simulations passed. Roadmap size 603
+big-o 10 100
+arrays 9 [0,8,3,7,2,6,4,9,1]
+strings 4 true
+binary 4 7
+linked 9 [1,9,4,6,2,7,3,8]
+stack 16 [1,9,4,6,2,7,3,8]
+queue 16 [8,3,7,2,6,4,9,1]
+hash 8 [9,1,2,3,4,"·",6,7,8]
+sort 47 [1,2,3,4,6,7,8,9]
+recursion 13 720
+pair 2 [0,6]
+window 6 19
+prefix 9 16
+merge 33 [1,2,3,4,6,7,8,9]
+quick 26 [1,2,3,4,6,7,8,9]
+tree 24 [2,3,5,6,7,8,9]
+heap 12 [9,5,8,2,3,6,7]
+trie 12 9
+bfs 12 [0,1,2,3,4,5]
+dfs 12 [0,1,2,3,4,5]
+greedy 5 3
+backtrack 15 true
+dp 6 13
+segment 7 16
+fenwick 11 16
+lcs 20 3
+dijkstra 17 [0,3,2,8,10,13]
+bellman 13 [0,4,1,5,6,8]
+floyd 39 [[0,3,2,8,10,13],[3,0,1,5,7,10],[2,1,0,6,8,11],[8,5,6,0,2,5],[10,7,8,2,0,3],[13,
+mst 7 13
+scc 8 [[0,2,1],[4,3,5]]
+kmp 12 2
+flow 6 6
+amort 6 13
+linear 7 6
+insert 40 [1,2,3,4,6,7,8,9]
+select 37 [1,2,3,4,6,7,8,9]
+Checked 540 frames.
+All 37 traces match the example outputs
+100 seeded array and string cases, all graph sources, 20 flow/cut cases and input guards passed.
+tests/compiler43.cjs
+Compiler trace tests passed
+tests/cortex.cjs
+Cortex intervals passed
+tests/data.cjs
+CSV, JSON, OLS, holdout isolation, loss and confusion counts passed
+tests/matrix.cjs
+Matrix passed
+tests/neuron.cjs
+132 gradient checks and 3 gate fits passed
+tests/nexus.cjs
+PASS: seven models, deterministic replay, 625 numerical gradient checks and reference cases
+tests/orbit.cjs
+tests/quantum.cjs
+PCA, normal probability and coverage checks passed
+tests/sandbox.cjs
+XOR [ 1, 0.021642801709792527 ]
+Rings [ 1, 0.08671559495728925 ]
+Clusters [ 1, 0.0052550585130848385 ]
+tests/singularity.cjs
+tests/ui-test.cjs
+OS controls, input guards, Bayes, gradient descent and search passed.
+37 studio routes, tabs, next/previous controls, quiz saves and six assessment modes passed in the Node DOM stub.
+
+Qt WebEngine browser run summaries
+qa1440.log:js: PASS
+qa390.log:js: PASS
+qa820.log:js: PASS
+ot-compiler.log:js: Python 0 i5total15
+ot-compiler.log:js: Python 1 i6product720
+ot-compiler.log:js: Python 2 i7a21b34
+ot-compiler.log:js: Python 3 i3a3b5
+ot-compiler.log:js: C++ 0 i5total15
+ot-compiler.log:js: C++ 1 i6product720
+ot-compiler.log:js: C++ 2 i7a21b34
+ot-compiler.log:js: C++ 3 i3a3b5
+ot-compiler.log:js: All runs passed
+ot-helix.log:js: Cyan · 0.59090   /   Pink · 5.76530   /   White · current loss 0.61954
+ot-helix.log:js: 40 intervals rendered Coverage92.50%Missed3Std. error0.4Width1.568
+ot-helix.log:js: 40 intervals rendered Coverage97.50%Missed1Std. error0.4Width1.568
+ot-helix.log:js: 100 intervals rendered Coverage96.00%Missed4Std. error0.4Width1.568
+ot-helix.log:js: 40 intervals rendered Coverage92.50%Missed3Std. error0.4Width1.568
+ot-pulse.log:js: core passed
+ot-pulse.log:js: data passed
+ot-pulse.log:js: ai passed
+ot-storage.log:js: legacy and malformed PASS

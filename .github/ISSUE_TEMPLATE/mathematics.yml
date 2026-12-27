@@ -1,0 +1,48 @@
+{
+  "name": "Mathematical discrepancy",
+  "description": "Report an incorrect formula or simulation",
+  "labels": [
+    "mathematics"
+  ],
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "Use synthetic examples. Do not include progress backups, personal details, credentials or security findings."
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "context",
+      "attributes": {
+        "label": "Where did this happen?",
+        "description": "Include the AXIOM version, module and online or offline mode."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "details",
+      "attributes": {
+        "label": "Details",
+        "description": "Include the seed, parameters, hand calculation, observed value and expected tolerance."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "evidence",
+      "attributes": {
+        "label": "Additional evidence",
+        "description": "Optional redacted screenshots or public references."
+      },
+      "validations": {
+        "required": false
+      }
+    }
+  ]
+}

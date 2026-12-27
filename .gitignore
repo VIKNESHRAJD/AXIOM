@@ -22,3 +22,6 @@ backups/
 # Original high-resolution photographs
 assets/*original*
 assets/**/*original*
+
+test-results/
+playwright-report/
