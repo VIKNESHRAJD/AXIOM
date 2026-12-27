@@ -1,3 +1,13 @@
+# AXIOM V3.5.0 · Multilingual Arena and Webb gallery
+
+Open index.html. Arena defaults to Python, with separate drafts and best scores per challenge and language. Python uses Skulpt, a Python 3 subset. C++ uses JSCPP with arrays, loops and standard input. It does not support the full C++ standard library. Both interpreters and the standard Webb photographs are embedded for offline use. Forge Python still uses Pyodide online. Use trusted code only.
+
+C++ starters read n followed by n values, ASCII codes for strings, or a length and values per row for nested arrays. Minimum coins also reads a target. Print one JSON value. JavaScript and Python return a value from solve(input). Select Courses to see the Webb gallery. Click any photo for the ESA source. Image credits appear in Settings. Interpreter licenses are embedded in index.html.
+
+The installer updates index.html, README.md and CHANGELOG.md from V3.4.0 and keeps a sibling backup.
+
+## Historical notes
+
 # AXIOM V3.4.0 · ARENA
 
 12 JavaScript exercises, five local checks each, saved drafts, hints and optional 15-minute practice sessions. The timer spans questions. Quiz bank links to the previous assessment system. Run only trusted code. Finite sample checks do not prove correctness. Installer expects V3.3.0.
