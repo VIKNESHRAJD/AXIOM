@@ -1,3 +1,9 @@
+# AXIOM V3.7.0 · QUANTUM
+
+Select a projection by clicking the PCA graph. The 70 samples use a seeded Gaussian generator. Normal interval probability uses composite Simpson integration. Confidence intervals simulate normal means with known population SD, with dynamic horizontal scaling. Use the Width readout to compare precision. The installer requires V3.6.0.
+
+## Historical notes
+
 # AXIOM V3.6.0 · NEURON
 
 Open the root for a rotating 3D network. Choose XOR, AND or OR. Adjust 1–3 hidden layers with 1–8 tanh units each. Changing architecture or gate resets training. Step through Forward, Backpropagate and Apply update or train for 500 epochs at a time. Select the example and connection to inspect. Scores use all four training rows and are not validation accuracy. Session weights reset on exit. Includes multilingual Arena and Webb images. Installer accepts V3.4.0 or V3.5.0.
