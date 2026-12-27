@@ -21,4 +21,4 @@ For an update, record upstream URL, revision and digest, review distribution ter
 
 ## Maintenance review
 
-See [runtime provenance and security findings](docs/PROVENANCE.md). The JSCPP bundle contains Lodash 4.17.20; retain its [license](docs/compiler43/Lodash.txt). The identified upstream JSCPP distribution matches the embedded blob exactly. The Skulpt runtime includes a build commit; the combined runtime and standard-library bundle has not yet been independently rebuilt. The review is not a statement of full third-party clearance.
+See [runtime provenance and security findings](docs/PROVENANCE.md). The downstream JSCPP bundle now contains Lodash 4.18.1; retain its [license](docs/compiler43/Lodash.txt). The original upstream JSCPP distribution matched the V4.3.1 embedded blob; SENTINEL replaces its Lodash module only. The Skulpt runtime includes a build commit; the combined runtime and standard-library bundle has not yet been independently rebuilt. The review is not a statement of full third-party clearance.

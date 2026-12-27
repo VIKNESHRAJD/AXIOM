@@ -15,6 +15,10 @@ function parse43(s){
  return {frames,out:out.join('\n').trim()}
 }
 
+function runtimePolicy432(lang,offlinePython=false){
+  const origin=lang==='Python'&&!offlinePython?'https://cdn.jsdelivr.net/pyodide/v0.27.7/full/':lang==='SQL'?'https://cdn.jsdelivr.net/npm/sql.js@1.13.0/dist/':'';
+  return "default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval' blob: "+origin+"; worker-src blob:; connect-src "+(origin||"'none'")+"; object-src 'none'; base-uri 'none'; form-action 'none'";
+}
 function nxForge(work,clean,studio=false){
  let starters={
  JavaScript:['const values = input.trim().split(/\\s+/).map(Number);\nlet total = 0;\nfor (const value of values) {\n  total += value;\n}\nconsole.log(total);','3 5 8','16'],
@@ -108,24 +112,28 @@ function nxForge(work,clean,studio=false){
  let expected,ready;
  function receive(e){
   if(!frame||e.source!==frame.contentWindow)return;
-  let v=e.data;if(v.answers&&work.arListener)work.arListener(e);
-  if(v.ready){ready=true;log.textContent='Running…';clearTimeout(timer);started=performance.now();timer=setTimeout(()=>finish('Stopped after 4 seconds. Check your loops.'),4000);return}
-  if(v.error){if(studio){v.log=trace43(String(v.log||''));v.error=String(v.error)+'\n'+(/nameerror|undefined|declared/i.test(v.error)?'Check variable spelling and scope.':/syntax|parse/i.test(v.error)?'Check punctuation, indentation and matching brackets.':/zero/i.test(v.error)?'Check the divisor before dividing.':'Check the input format and supported language features.')}finish((ready?'Program error':'Runtime unavailable. Check the connection or CDN access.')+'\n'+v.error+'\n'+(v.log||''));return}
-  let out=studio?trace43(String(v.log||'')):String(v.log||'').trim();finish((out||'(no output)')+'\n\n'+(expected?(out===expected?'Test passed':'Output differs from expected'):'Finished')+' · '+(performance.now()-started).toFixed(1)+' ms')
+  let v=e.data;if(!v||typeof v!=='object')return;
+  if(v.answers&&(!Array.isArray(v.answers)||v.answers.length!==5||v.answers.some(a=>typeof a!=='string'||a.length>500)))return;
+  if(v.answers&&work.arListener)work.arListener(e);
+  if(v.ready===true){if(ready)return;ready=true;log.textContent='Running…';clearTimeout(timer);started=performance.now();timer=setTimeout(()=>finish('Stopped after 4 seconds. Check your loops.'),4000);return}
+  if(typeof v.error==='string'){v.error=v.error.slice(0,2000);v.log=typeof v.log==='string'?v.log.slice(0,32000):'';if(studio){v.log=trace43(String(v.log||''));v.error=String(v.error)+'\n'+(/nameerror|undefined|declared/i.test(v.error)?'Check variable spelling and scope.':/syntax|parse/i.test(v.error)?'Check punctuation, indentation and matching brackets.':/zero/i.test(v.error)?'Check the divisor before dividing.':'Check the input format and supported language features.')}finish((ready?'Program error':'Runtime unavailable. Check the connection or CDN access.')+'\n'+v.error+'\n'+(v.log||''));return}
+  if(typeof v.log!=='string')return;
+  let raw=v.log.slice(0,32000),out=studio?trace43(raw):raw.trim();finish((out||'(no output)')+'\n\n'+(expected?(out===expected?'Test passed':'Output differs from expected'):'Finished')+' · '+(performance.now()-started).toFixed(1)+' ms')
  }
  window.addEventListener('message',receive);
  run.onclick=()=>{
   stop.disabled=false;run.disabled=true;expected=expect.value.trim();ready=false;log.textContent='Loading runtime…';
+  if(editor.value.length>30000||stdin.value.length>8000){finish('Source limit: 30,000 characters. Input limit: 8,000 characters.');return}
   let payload={lang,code:editor.value,input:stdin.value};if(studio){frames43=[];paint43();current43={...payload,expected};payload.studio=true;payload.code=watch43(payload.code,lang);editor.readOnly=stdin.readOnly=expect.readOnly=sel.disabled=get('#nxexample').disabled=true}
   if(get('#pick34'))payload.tests=arBank[+get('#pick34').value][5].map(t=>t[0]);
-  const sources=({JavaScript:'',SQL:'https://cdn.jsdelivr.net/npm/sql.js@1.13.0/dist/',Python:'https://cdn.jsdelivr.net/pyodide/v0.27.7/full/', 'C++':'https://felixhao28.github.io/JSCPP/dist/'})[lang];
+  const policy=runtimePolicy432(lang,!!(payload.tests||studio));
   if(payload.tests&&lang==='C++')payload.inputs=payload.tests.map(cppInput);
   if(lang==='C++'||lang==='Python'&&(payload.tests||studio))payload.cppSource=new TextDecoder().decode(Uint8Array.from(atob(lang==='C++'?cppBundle:skBundle),v=>v.charCodeAt(0)));
   let target=document.createElement('iframe');frame=target;target.hidden=true;target.setAttribute('sandbox','allow-scripts');
   const worker='('+nxWorker.toString()+')()';
-  target.srcdoc=`<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval' blob: ${sources}; worker-src blob:; connect-src ${sources||"'none'"}"><script type="text/javascript">
-   let w;onmessage=e=>{if(e.source!==parent)return;if(e.data==='stop'){if(w)w.terminate();return}w=new Worker(URL.createObjectURL(new Blob([${JSON.stringify(worker)}],{type:'text/javascript'})));
-   w.onmessage=e=>parent.postMessage(e.data,'*');w.onerror=e=>parent.postMessage({error:e.message||'Worker could not start'},'*');if(e.data.cppSource){e.data.cppURL=URL.createObjectURL(new Blob([e.data.cppSource],{type:'text/javascript'}));delete e.data.cppSource}w.postMessage(e.data);setTimeout(()=>w.terminate(),50000)}
+  target.srcdoc=`<meta http-equiv="Content-Security-Policy" content="${policy}"><script type="text/javascript">
+   let w,started=false,workerURL,cppURL;const stop=()=>{if(w)w.terminate();if(workerURL)URL.revokeObjectURL(workerURL);if(cppURL)URL.revokeObjectURL(cppURL)};onmessage=e=>{if(e.source!==parent)return;if(e.data==='stop'){stop();return}if(started)return;started=true;workerURL=URL.createObjectURL(new Blob([${JSON.stringify(worker)}],{type:'text/javascript'}));w=new Worker(workerURL);
+   w.onmessage=e=>parent.postMessage(e.data,'*');w.onerror=e=>parent.postMessage({error:e.message||'Worker could not start'},'*');if(e.data.cppSource){e.data.cppURL=cppURL=URL.createObjectURL(new Blob([e.data.cppSource],{type:'text/javascript'}));delete e.data.cppSource}w.postMessage(e.data);setTimeout(stop,50000)}
    <\/script>`;
   target.onload=()=>{if(target===frame)target.contentWindow.postMessage(payload,'*')};
   work.append(target);timer=setTimeout(()=>finish('Runtime could not load within 45 seconds.'),45000)

@@ -2,7 +2,7 @@ function home(){
  const [d,n]=stats(),resume=state.recent&&Object.hasOwn(labs,state.recent);
  app.innerHTML=`<div class="wrap prism">
  <section class="vista reveal">
- <div class="vista-copy"><small><i></i> V4.3.1 · OPEN / INTERACTIVE 3D</small>
+ <div class="vista-copy"><small><i></i> V4.3.2 · OPEN / INTERACTIVE 3D</small>
  <h1>Explore in<br><em>3D.</em></h1>
  <p>Rotate, zoom and inspect real algorithm steps, data points and scientific simulations across all three learning paths.</p>
  <div class="controls"><button class="primary" data-go="nexus">Launch NEXUS ↗</button><button data-go="lab/regression">3D regression →</button></div>

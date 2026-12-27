@@ -27,8 +27,8 @@ jobs:
         with:
           name: AXIOM-OPEN
           path: |
-            dist/AXIOM-V4.3.1-OPEN.zip
-            dist/AXIOM-V4.3.1.html
+            dist/AXIOM-V4.3.2-OPEN.zip
+            dist/AXIOM-V4.3.2.html
             dist/SHA256SUMS.txt
           retention-days: 7
   browser:

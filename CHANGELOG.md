@@ -1,3 +1,7 @@
+# AXIOM V4.3.2 — SENTINEL (candidate)
+
+Replace the legacy Lodash module in JSCPP with the identified 4.18.1 upstream distribution. Restrict offline runtimes to no external network sources; guard worker messages, source size, and teardown. Add compatibility and security regression checks. See [provenance](docs/PROVENANCE.md) and [security limits](SECURITY.md).
+
 # AXIOM V4.3.1 — OPEN Maintenance (candidate)
 
 Added visible Webb image attribution, upstream runtime provenance and a clean-commit release packager. No curriculum, interpreter, progress key or simulation changes. See [maintenance review](docs/PROVENANCE.md) for remaining runtime security and licensing work.

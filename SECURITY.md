@@ -9,3 +9,7 @@ AXIOM uses localStorage. axiom-v1 includes curriculum marks, notes, assessments,
 Use browser developer tools to remove only axiom-v1 and axiom40 from Local Storage after making any needed backups, then reload. Clearing site data can also affect other applications. File URLs and private sessions may have different persistence rules. There is no account recovery.
 
 The default build does not add telemetry. The host may log requests. Original-quality imagery may contact ESA/Webb. Forge Python and SQL load code from jsDelivr. External reading opens third-party websites. See [notices](THIRD_PARTY_NOTICES.md). Never run untrusted source or paste credentials. Worker, iframe, output and time limits reduce disruption but do not guarantee containment. Review dependencies and permission changes before merging. Do not execute PR content with deployment credentials.
+
+## SENTINEL runtime boundaries
+
+JavaScript, C++ and embedded Python use an opaque-origin sandboxed iframe and a blob worker with no external script or connection sources. Forge Python and SQL require their specific versioned CDN paths. Execution input/output limits and timeout handling are defense-in-depth: user code can still consume resources, and browser isolation is not a guarantee against malicious code. The learner assessment runs locally and must not be used as a tamper-resistant exam. A full dependency and transitive license audit remains open.

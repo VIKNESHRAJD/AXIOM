@@ -1,4 +1,4 @@
-/* Lodash 4.17.20 notice (included in the JSCPP bundle)
+/* Lodash 4.18.1 notice (included in the JSCPP bundle)
 Copyright OpenJS Foundation and other contributors <https://openjsf.org/>
 
 Based on Underscore.js, copyright Jeremy Ashkenas,
@@ -102,7 +102,7 @@ function storageAlertOpen() {
 function announceOpen() {
   const title = document.querySelector('#app h1')?.textContent || 'Workspace'
   document.querySelector('#routeOpen').textContent = title
-  document.title = title + ' · AXIOM V4.3.1'
+  document.title = title + ' · AXIOM V4.3.2'
   document.querySelectorAll('#app button[title]:empty').forEach(b=>b.setAttribute('aria-label',b.title))
 }
 

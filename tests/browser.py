@@ -29,7 +29,7 @@ with sync_playwright() as api:
         page.reload()
         assert page.evaluate("Object.keys(state.done).length>=4")
         if width==1440:
-            for name,path in [('pulse','singularity'),('helix','helix'),('compiler','compiler')]:
+            for name,path in [('pulse','singularity'),('helix','helix'),('compiler','compiler'),('sentinel','forge')]:
                 page.goto(url+'?suite='+name+'#/nexus/'+path)
                 page.evaluate((root/f'tests/{name}-browser.js').read_text())
             page.evaluate("localStorage.setItem('axiom-v1','{broken')")

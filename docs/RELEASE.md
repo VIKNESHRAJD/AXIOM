@@ -1,9 +1,5 @@
-# AXIOM V4.3.1 — OPEN Maintenance
+# AXIOM V4.3.2 — SENTINEL
 
-Candidate; preserve the published 4.3.0+open tag. This maintenance update adds visible image credits, records runtime provenance, and packages only committed source and selected embedded assets. The learning experience and progress storage are unchanged.
+Security maintenance candidate after OPEN V4.3.1. Upgrades embedded Lodash to 4.18.1, restricts offline runtime network sources, validates worker replies and adds regression tests. The C++ interpreter is a documented downstream bundle; Python and JS remain available. No learning state changes. See [provenance](PROVENANCE.md) and [safety limitations](../SECURITY.md).
 
-Review the [provenance findings](PROVENANCE.md) and [release gates](RELEASE-CHECKLIST.md) before tagging. The existing interpreter bytes are unchanged.
-
-## Artifacts
-
-Generate AXIOM-V4.3.1-OPEN.zip, AXIOM-V4.3.1.html, and SHA256SUMS.txt using the clean committed tree. The archive intentionally excludes optional original-resolution photos and unused legacy assets. Verify both checksums together. See [deployment](DEPLOY.md).
+Publish only after all browser checks and maintainer review. Package AXIOM-V4.3.2-OPEN.zip, AXIOM-V4.3.2.html and SHA256SUMS.txt from the approved commit.
