@@ -269,3 +269,6 @@ body .nx .nxside p,body .nx .nxlegend{color:#ebd7e3}
 #intervalOpen table{width:100%;text-align:right;font-variant-numeric:tabular-nums}
 #intervalOpen th,#intervalOpen td{padding:8px;white-space:nowrap;border-bottom:1px solid #ffffff25}
 #intervalOpen thead th{position:sticky;top:0;background:#2e1528}
+
+/* Clearly visible source attribution on the Webb observation cards. */
+.webbCredit{font-size:.875rem;line-height:1.5;margin:.5rem 0 0;color:inherit;overflow-wrap:anywhere}.webbCredit a{color:inherit;text-decoration:underline;text-underline-offset:3px}

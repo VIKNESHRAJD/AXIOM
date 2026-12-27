@@ -15,6 +15,15 @@ async function openSuite(){
    let id=box.dataset.topic,prev=box.checked;box.click()
    assert(JSON.parse(localStorage.getItem('axiom-v1')).done[id]!==prev,'Saved checkbox')
  }
+ await route('home')
+ const images=[...document.querySelectorAll('img[data-photo]')]
+ assert(images.length===3,'Expected three observations')
+ for(const image of images){
+   await image.decode()
+   const credit=image.closest('article').querySelector('.webbCredit')
+   assert(image.naturalWidth>0 && credit && credit.getBoundingClientRect().height>0,'Offline photo and visible credit')
+   assert(credit.querySelector('a').href.includes('esawebb.org/images/'),'Official source attribution')
+ }
  await route('progress');await route('nexus/singularity')
  assert(q('#start41'),'Pulse route')
  await route('nexus/quantum')

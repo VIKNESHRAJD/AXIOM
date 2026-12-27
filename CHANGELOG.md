@@ -1,3 +1,7 @@
+# AXIOM V4.3.1 — OPEN Maintenance (candidate)
+
+Added visible Webb image attribution, upstream runtime provenance and a clean-commit release packager. No curriculum, interpreter, progress key or simulation changes. See [maintenance review](docs/PROVENANCE.md) for remaining runtime security and licensing work.
+
 # AXIOM V4.3.0 — OPEN (4.3.0+open)
 
 Added reproducible source assembly, guarded storage reads, keyboard focus and announcements, a numerical confidence-interval table, community guides and release automation. Preserves the prior COMPILER build and Pulse correction. See [release notes](docs/RELEASE.md).

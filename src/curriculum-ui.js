@@ -2,7 +2,7 @@ function home(){
  const [d,n]=stats(),resume=state.recent&&Object.hasOwn(labs,state.recent);
  app.innerHTML=`<div class="wrap prism">
  <section class="vista reveal">
- <div class="vista-copy"><small><i></i> V4.3.0+open · OPEN / INTERACTIVE 3D</small>
+ <div class="vista-copy"><small><i></i> V4.3.1 · OPEN / INTERACTIVE 3D</small>
  <h1>Explore in<br><em>3D.</em></h1>
  <p>Rotate, zoom and inspect real algorithm steps, data points and scientific simulations across all three learning paths.</p>
  <div class="controls"><button class="primary" data-go="nexus">Launch NEXUS ↗</button><button data-go="lab/regression">3D regression →</button></div>
@@ -13,7 +13,7 @@ function home(){
  <div class="routes">${Object.keys(names).map((t,i)=>`<button class="route" data-go="${t}"><div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">${Array.from({length:9},(_,j)=>i===0?`<path d="M4 ${12+j*3}l20 -10 20 10-20 10z"/>`:i===1?`<ellipse cx="24" cy="${9+j*3.7}" rx="19" ry="6" />`:`<ellipse cx="24" cy="24" rx="21" ry="9" transform="rotate(${j*20} 24 24)"/>`).join('')}</svg><small>0${i+1} / ${curriculum[t].length} modules</small><span>↗</span></div><h3>${names[t]}</h3><p>${desc[t]}</p><div class="progress"><i style="width:${pct(t)}%"></i></div><small>${stats(t)[0]} / ${stats(t)[1]} topics reviewed</small></button>`).join('')}</div></section>
  <section class="section"><div class="section-title"><h2>Visual labs</h2><button data-go="labs">All ${Object.keys(labs).length} labs ↗</button></div><div class="labgrid">${['dispatch','dijkstra','regression','attention'].map(labCard).join('')}</div></section>
  <section class="section"><div class="section-title"><h2>Your learning record</h2><button data-go="assessment">Practice in Arena ↗</button></div><div class="statline"><div><strong>${d} / ${n}</strong><small>Topics reviewed</small></div><div><strong>${Object.values(state.verified).filter(Boolean).length}</strong><small>Lab quizzes passed</small></div></div></section>
- <section class="section"><div class="pathhead"><h2>Webb observations</h2><button data-go="settings">Image settings & credits ↗</button></div><div class="routes">${Object.keys(photographs).map(k=>`<article><div class="track-art webb35"><img data-photo="${k}" alt="${esc(photographs[k].name)}" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;display:block;opacity:1"></div><h3>${photographs[k].name}</h3></article>`).join('')}</div></section></div>`;
+ <section class="section"><div class="pathhead"><h2>Webb observations</h2><button data-go="settings">Image settings & credits ↗</button></div><div class="routes">${Object.keys(photographs).map(k=>`<article><div class="track-art webb35"><img data-photo="${k}" alt="${esc(photographs[k].name)}" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;display:block;opacity:1"></div><h3>${photographs[k].name}</h3><p class="webbCredit">Credit: <a href="https://esawebb.org/images/${photographs[k].id}/" target="_blank" rel="noopener noreferrer">${esc(photographs[k].credit)}</a><br><a href="https://esawebb.org/copyright/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> · displayed crop</p></article>`).join('')}</div></section></div>`;
  wirePhotos();
  let ring=$('.orbit'),angle=0;
  $('.insignia').onclick=()=>{angle+=120;ring.style.setProperty('--turn',angle+'deg')};

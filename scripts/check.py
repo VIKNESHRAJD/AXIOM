@@ -6,6 +6,7 @@ os.chdir(root)
 def run(*args):
     subprocess.run(args,check=True)
 run(sys.executable,'scripts/build.py','--check')
+run(sys.executable,'tests/package_policy.py')
 class Inspect(HTMLParser):
     ids=set()
     def handle_starttag(self,tag,attrs):
