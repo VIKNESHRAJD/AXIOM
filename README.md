@@ -1,3 +1,7 @@
+# AXIOM V4.2.1 · Pulse correction
+
+Open Singularity → Pulse. All three answers are now shuffled separately from the prompt. Scoring and review use the correct answer. Earlier Pulse results are unreliable and retained separately in browser storage. Other progress is unchanged. Supports stock V4.1.0 and V4.2.0.
+
 # AXIOM V4.2.0 · HELIX
 
 Quantum now plots intervals using computed standard error. Helix adds animated forward signals and backward gradients to the logic gate trainer. Gold dots scale with absolute mean gradient. The surface samples 225 combinations around the inspected parameter pair with other weights fixed. Choose a point to inspect it. Install over stock V4.0.0 or V4.1.0.
