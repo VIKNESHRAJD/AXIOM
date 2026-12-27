@@ -1,5 +1,5 @@
-# AXIOM V4.3.2 — SENTINEL
+# AXIOM V4.3.3 — EVIDENCE
 
-Security maintenance candidate after OPEN V4.3.1. Upgrades embedded Lodash to 4.18.1, restricts offline runtime network sources, validates worker replies and adds regression tests. The C++ interpreter is a documented downstream bundle; Python and JS remain available. No learning state changes. See [provenance](PROVENANCE.md) and [safety limitations](../SECURITY.md).
+Verification candidate: 105 chapters, 603 topic IDs, quiz contract checks, keyboard route focus, byte-level archive verification and per-engine timing reports. These structural checks do not prove educational correctness or formal WCAG conformance. Existing interpreter bytes are unchanged.
 
-Publish only after all browser checks and maintainer review. Package AXIOM-V4.3.2-OPEN.zip, AXIOM-V4.3.2.html and SHA256SUMS.txt from the approved commit.
+Review the browser results, then package and verify the committed source. The tag-generated archive, standalone HTML, SHA256SUMS.txt and EVIDENCE.json must agree with the approved commit. See [QA guide](TESTING.md).

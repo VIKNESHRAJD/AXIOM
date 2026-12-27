@@ -4,7 +4,7 @@ title: "AXIOM — Interactive computing laboratories"
 authors:
   - name: "VIKNESHRAJD"
     website: "https://github.com/VIKNESHRAJD"
-version: "4.3.2"
+version: "4.3.3"
 type: software
 repository-code: "https://github.com/VIKNESHRAJD/AXIOM"
 license: MIT

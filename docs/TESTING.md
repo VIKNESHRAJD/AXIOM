@@ -32,3 +32,11 @@ The runner serves loopback, disables network after startup, checks local state a
 ## Manual accessibility checks
 
 Tab to Skip to workspace, activate it and reach the first lab control without a mouse. Check that focus remains visible on glass panels, text still wraps at 200% zoom, and the display tolerates 320 CSS pixels. With VoiceOver or NVDA confirm a route announcement, answer explanation, the interval table header relationships and coverage words. Select reduced motion and check initial map motion. Record failures using the accessibility form. Check color contrast against the actual composited background.
+
+## EVIDENCE 4.3.3
+
+Run `python3 scripts/check.py` to validate curriculum IDs, chapter group structure, quiz option uniqueness and answer indices, in addition to model-specific numerical tests. This is a structural and reference-case review, not an expert review of every lesson.
+
+After committing, run `python3 scripts/package.py` and `python3 scripts/verify_release.py`. The latter validates checksums, archive membership, file modes, exact bytes from HEAD and the 18 MiB standalone HTML budget; it produces dist/EVIDENCE.json. Browser CI records startup and scenario elapsed time in separate JSON artifacts by engine and viewport. Measurements depend on the runner, hardware and cache; do not interpret them as a performance improvement without a controlled comparison.
+
+The new browser case checks skip-to-main, route announcements, heading focus transfer, active navigation and focus-mode accessibility states. The full WCAG, screen-reader and individual lesson accuracy audits remain outstanding.

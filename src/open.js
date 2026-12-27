@@ -99,11 +99,23 @@ function storageAlertOpen() {
   warning.append(close)
   document.body.append(warning)
 }
+let announcedRoute433 = null
 function announceOpen() {
   const title = document.querySelector('#app h1')?.textContent || 'Workspace'
   document.querySelector('#routeOpen').textContent = title
-  document.title = title + ' · AXIOM V4.3.2'
+  document.title = title + ' · AXIOM V4.3.3'
   document.querySelectorAll('#app button[title]:empty').forEach(b=>b.setAttribute('aria-label',b.title))
+  const route=location.hash.replace(/^#\/?/,'')||'nexus/compiler'
+  document.querySelectorAll('nav button[data-go]').forEach(b=>{
+    if(b.dataset.go===route)b.setAttribute('aria-current','page')
+    else b.removeAttribute('aria-current')
+  })
+  const heading=document.querySelector('#app h1')
+  if(heading){
+    heading.setAttribute('tabindex','-1')
+    if(announcedRoute433!==null&&announcedRoute433!==route)heading.focus({preventScroll:true})
+  }
+  announcedRoute433=route
 }
 
 // Derive the table from the exact same simulated means and margin as the canvas.

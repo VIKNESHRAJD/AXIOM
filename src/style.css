@@ -272,3 +272,6 @@ body .nx .nxside p,body .nx .nxlegend{color:#ebd7e3}
 
 /* Clearly visible source attribution on the Webb observation cards. */
 .webbCredit{font-size:.875rem;line-height:1.5;margin:.5rem 0 0;color:inherit;overflow-wrap:anywhere}.webbCredit a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+
+/* Keep route-change heading focus visible without altering layout. */
+#app h1:focus-visible{outline:2px solid #ff75a5;outline-offset:5px;border-radius:4px}

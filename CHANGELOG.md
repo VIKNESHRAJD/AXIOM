@@ -1,3 +1,7 @@
+# AXIOM V4.3.3 — EVIDENCE (candidate)
+
+Add curriculum and quiz contract checks, keyboard route focus and current navigation semantics, a standalone size budget, byte-level archive verification, and browser timing reports. Preserve existing content, runtimes and progress.
+
 # AXIOM V4.3.2 — SENTINEL (candidate)
 
 Replace the legacy Lodash module in JSCPP with the identified 4.18.1 upstream distribution. Restrict offline runtimes to no external network sources; guard worker messages, source size, and teardown. Add compatibility and security regression checks. See [provenance](docs/PROVENANCE.md) and [security limits](SECURITY.md).
