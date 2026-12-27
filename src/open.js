@@ -103,7 +103,7 @@ let announcedRoute433 = null
 function announceOpen() {
   const title = document.querySelector('#app h1')?.textContent || 'Workspace'
   document.querySelector('#routeOpen').textContent = title
-  document.title = title + ' · AXIOM V4.4.0'
+  document.title = title + ' · AXIOM V4.5.0'
   document.querySelectorAll('#app button[title]:empty').forEach(b=>b.setAttribute('aria-label',b.title))
   const route=location.hash.replace(/^#\/?/,'')||'nexus/compiler'
   document.querySelectorAll('nav button[data-go]').forEach(b=>{

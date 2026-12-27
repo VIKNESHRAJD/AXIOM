@@ -15,4 +15,6 @@ navigation
 worker
 compiler
 scholar
+mentor
+architect
 routes

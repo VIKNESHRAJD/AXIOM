@@ -1,3 +1,9 @@
+# AXIOM V4.5.0 — MENTOR / ARCHITECT
+
+Combined adaptive review and architecture simulation. Preserves SCHOLAR, curriculum and labs. See [learning systems notes](MENTOR-ARCHITECT.md).
+
+Run the full browser matrix and release verification before tagging v4.5.0.
+
 # AXIOM V4.4.0 — SCHOLAR
 
 A local guided study workspace on top of the existing learning paths. Choose a path and daily budget, create a seven-day calendar, review curriculum topics, complete practical project checklists and export classroom worksheets. Existing simulations and runtimes are unchanged. No cloud classroom, automatic grading or certified mastery. See [Scholar guide](SCHOLAR.md).

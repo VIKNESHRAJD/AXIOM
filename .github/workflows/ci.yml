@@ -33,8 +33,8 @@ jobs:
         with:
           name: AXIOM-OPEN
           path: |
-            dist/AXIOM-V4.4.0-OPEN.zip
-            dist/AXIOM-V4.4.0.html
+            dist/AXIOM-V4.5.0-OPEN.zip
+            dist/AXIOM-V4.5.0.html
             dist/SHA256SUMS.txt
             dist/EVIDENCE.json
           retention-days: 7

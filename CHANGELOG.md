@@ -1,3 +1,7 @@
+# AXIOM V4.5.0 — MENTOR / ARCHITECT (candidate)
+
+Merged adaptive revision, spaced review, topic accuracy and lesson recommendations with an interactive capacity, cache, failure and queue simulator. Local-only evidence and deterministic model; no production benchmarking.
+
 # AXIOM V4.4.0 — SCHOLAR (candidate)
 
 Introduce a local seven-day study planner for all three learning paths, shared curriculum review checkboxes, six practical projects with criteria, notes, and a downloadable worksheet that omits private notes. Existing simulations and runtimes are unchanged.

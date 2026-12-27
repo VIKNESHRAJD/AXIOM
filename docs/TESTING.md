@@ -44,3 +44,7 @@ The new browser case checks skip-to-main, route announcements, heading focus tra
 ## SCHOLAR 4.4.0
 
 The pure planner tests exercise all three paths and four study budgets, date rollover, repeat-generation stability, unique topic allocation, project self-checks, backup normalization and worksheet privacy. The browser suite checks study plan generation, shared checkbox progress, experiment-note persistence and reopening Scholar at each tested viewport.
+
+## MENTOR / ARCHITECT 4.5.0
+
+`node tests/mentor-architect.cjs` checks all 18 review items, due scheduling, repeat prevention, 240 topology configurations, conservation, failures, and queue growth/drain. The existing browser matrix now visits both routes and tests saved answers, failure settings and clock controls.
