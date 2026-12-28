@@ -1,0 +1,30 @@
+const fs=require('node:fs'),assert=require('node:assert/strict')
+const src=fs.readFileSync('src/infinity.js','utf8')
+const {clean,finish,project,week,clock,journeys,nodes,catalog}=Function(src+'\nreturn {clean:infClean500,finish:infFinish500,project:infProject500,week:infWeek500,clock:infClock500,journeys:infJourneys500,nodes:infNodes500,catalog:infCatalog500}')()
+const now=1766930000000
+const routes=[...new Set([...journeys.flatMap(j=>j[3].map(s=>s[0])),...nodes.map(n=>n[0]),'tensor','studio'])].map(route=>({route}))
+const dirty={tab:'bad',journey:'x',pins:['studio','studio','https://example.org','academia'],checked:{'algorithms:0':true,'algorithms:999':true,'research:0':false},active:{route:'studio',start:now-3000},sessions:[{route:'studio',start:now-60000,end:now},{route:'bad',start:1,end:2},{route:'studio',start:now,end:now-1},{route:'studio',start:now-20000000,end:now}]}
+let s=clean(dirty,routes,now)
+assert.equal(s.tab,'overview');assert.equal(s.journey,'algorithms');assert.deepEqual(s.pins,['studio','academia']);assert.deepEqual(s.checked,{'algorithms:0':true});assert.equal(s.sessions.length,1)
+assert(finish(s,now));assert.equal(s.active,null);assert.equal(s.sessions.at(-1).end-s.sessions.at(-1).start,3000)
+s=clean({active:{route:'studio',start:now-20000000}},routes,now);assert(finish(s,now));assert.equal(s.sessions[0].end-s.sessions[0].start,14400000)
+assert.equal(clean({active:{route:'studio',start:now+1}},routes,now).active,null)
+s=clean({active:{route:'studio',start:now}},routes,now);assert(!finish(s,now-1));assert.equal(s.sessions.length,0)
+assert.equal(clean({sessions:Array(200).fill(dirty.sessions[0])},routes,now).sessions.length,180)
+for(let a=-180;a<=180;a+=15)for(let b=-75;b<=75;b+=15)for(const z of [.65,1,1.25]){
+ const p=project(a,b,z);assert.equal(p.length,nodes.length);for(const v of p)assert(Number.isFinite(v.x)&&Number.isFinite(v.y)&&v.x>=0&&v.x<=100&&v.y>=0&&v.y<=100)
+}
+assert.notDeepEqual(project(0,0,1),project(90,0,1));assert.notDeepEqual(project(0,0,1),project(0,45,1));assert.notDeepEqual(project(0,0,1),project(0,0,.65))
+assert.equal(clock(3661000),'01:01:01');assert.equal(clock(-1000),'00:00:00')
+assert.equal(week([dirty.sessions[0]],now).reduce((a,d)=>a+d.ms,0),60000)
+assert.equal(week([],now).length,7)
+const ui=fs.readFileSync('src/curriculum-ui.js','utf8'),start=fs.readFileSync('src/start.js','utf8'),studio=fs.readFileSync('src/studio.js','utf8')
+const groups=ui.slice(ui.indexOf('const lucidGroups481='),ui.indexOf('function lucidCard481'))
+const cv=start.slice(start.indexOf('const curriculum='),start.indexOf('const $='))
+const lab=ui.slice(ui.indexOf('const labs='),ui.indexOf('const labs=')+ui.slice(ui.indexOf('const labs=')).indexOf('\n};')+3)
+const nx=studio.slice(studio.indexOf('const nxCatalog='),studio.indexOf('const nxCatalog=')+studio.slice(studio.indexOf('const nxCatalog=')).indexOf('\n};')+3)
+const names={core:'Computer Science',data:'Data Science',ai:'AI Engineering'}
+const real=Function('names',cv+groups+lab+nx+src+'\nreturn infCatalog500()')(names)
+assert.equal(new Set(real.map(v=>v.route)).size,real.length)
+for(const r of routes)assert(real.some(v=>v.route===r.route),'Missing journey destination '+r.route)
+console.log('INFINITY: '+real.length+' unique destinations, six journeys, 825 finite 3D views, bounded sessions and validation passed')

@@ -1,3 +1,15 @@
+# AXIOM V5.1.0 — GENOME
+
+See the [GENOME guide](GENOME.md). Build on INFINITY, review full CI and preserve third-party terms before tagging.
+
+# AXIOM V5.0.0 — INFINITY
+
+See the [Infinity guide](INFINITY.md). Review the branch based on ACADEMIA and run browser CI before tagging.
+
+# AXIOM V4.9.0 — ACADEMIA
+
+Eight scientific research modules with local notes, explicitly synthetic examples, and numerical checks. See [Academia guide](ACADEMIA.md). Run full CI before tagging.
+
 # AXIOM V4.8.1 — LUCID
 
 Original rose glass styling, grouped navigation, rounded cards and accessible feedback. See [LUCID notes](LUCID.md). Run full CI before tagging.

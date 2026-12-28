@@ -1,16 +1,16 @@
-# SCHOLAR review and deployment
+# GENOME review and deployment
 
-Apply this patch on the existing V4.3.3 review branch while PR #5 is open. It adds a second commit to the same PR rather than deploying to main.
+GENOME starts from V5.0.0 INFINITY. At preparation time `release/infinity-500` held this source while `main` was V4.8.1. Do not force push or rewrite history.
 
 ```bash
 (
 set -e
 cd "$HOME/DataScience/AXIOM-431-review"
-git switch release/open-431
+test -z "$(git status --porcelain --untracked-files=no)"
 git fetch origin
-git merge --ff-only origin/release/open-431
-test -z "$(git status --porcelain)"
-patch="$HOME/Downloads/AXIOM-v4.8.1-lucid.patch"
+git switch -c release/genome-510 origin/release/infinity-500
+grep -q '^version: "5.0.0"$' CITATION.cff
+patch="$HOME/Downloads/AXIOM-v5.1.0-genome.patch"
 test -f "$patch"
 git apply --check --index "$patch"
 git apply --index "$patch"
@@ -19,15 +19,18 @@ python3 scripts/build.py
 python3 scripts/check.py
 git add index.html
 git diff --cached --check
-git diff --cached --stat
 )
 ```
 
-Review the changed files, then commit and push to the existing branch. CI runs on the same PR.
+If the branch already exists, switch to it rather than re-creating it. If version 5.1.0 is already installed, skip patch application and verify. If the patch check fails, stop instead of forcing it.
+
+Review and commit the source changes, then package and push:
 
 ```bash
-git commit -m "V4.8.1 LUCID - Glass interface"
-git push origin release/open-431
+git commit -m "V5.1.0 GENOME - Evidence-linked personal learning"
+python3 scripts/package.py
+python3 scripts/verify_release.py
+git push -u origin release/genome-510
 ```
 
-After the complete browser matrix passes and the maintainer approves, merge via GitHub. Verify GitHub Pages against the merged commit. Package from a clean committed tree using `python3 scripts/package.py`, then verify `(cd dist && shasum -a 256 -c SHA256SUMS.txt)`. Tag the reviewed version v4.8.1 only after verification. Preserve v4.3.0+open and prior history.
+Open a pull request into main. If earlier release branches have not merged, the diff includes those releases too. Review all changes, wait for browser CI, approve and merge, then verify the deployed version at GitHub Pages. Tag v5.1.0 only after verification. Maintain the existing third-party notices and tags.

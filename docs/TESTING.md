@@ -58,3 +58,15 @@ The pure planner tests exercise all three paths and four study budgets, date rol
 `node tests/career.cjs` checks role/language evidence, local state validation and all three SQL reference results using Python SQLite. The browser suite checks resume of mock drafts, direct Arena launch and prefilled Forge SQL without requiring network.
 
 Home startup: bare URL, empty hash, explicit Home and Compiler links are checked; the active Home navigation and accessibility announcement use the same route resolver.
+
+## ACADEMIA 4.9.0
+
+The research unit tests check reference numerical results, deterministic samples, classification ties and edge cases, matched-seed inputs, correction for multiple comparisons, and normalized storage. The browser suite opens all eight research modules, checks computed output, rejects invalid input, records results, and confirms persistence and viewport width. Real study assumptions and externally reported papers require human review.
+
+## INFINITY 5.0.0
+
+`node tests/infinity.cjs` checks destination uniqueness, journey routes, projected map geometry, limits and session accounting. The browser suite checks navigation, pinning, a journey checkbox, 3D rotation and focus session persistence.
+
+## GENOME 5.1.0
+
+`node tests/genome.cjs` checks chapter coverage, question contracts, prerequisite acyclicity, evidence counts, review schedules, guarded state normalization, sprint budgets and projection limits. Browser tests cover the skill map, diagnostics, planning, project notes and preservation of the existing Infinity record.
