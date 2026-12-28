@@ -56,3 +56,5 @@ The pure planner tests exercise all three paths and four study budgets, date rol
 ## CAREER 4.8.0
 
 `node tests/career.cjs` checks role/language evidence, local state validation and all three SQL reference results using Python SQLite. The browser suite checks resume of mock drafts, direct Arena launch and prefilled Forge SQL without requiring network.
+
+Home startup: bare URL, empty hash, explicit Home and Compiler links are checked; the active Home navigation and accessibility announcement use the same route resolver.

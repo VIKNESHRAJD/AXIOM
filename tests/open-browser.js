@@ -8,7 +8,10 @@ async function openSuite(){
    assert(q('#app').textContent.length>10,path)
    assert(document.documentElement.scrollWidth<=innerWidth+3,'Overflow '+path+' '+document.documentElement.scrollWidth)
  }
- assert(q('#nxrun'),'Startup')
+ assert(q('.vista h1')&&q('.topnav button[data-go=home]').getAttribute('aria-current')==='page','Home startup')
+ await route('nexus/compiler')
+ assert(q('#nxrun'),'Explicit Compiler deep link')
+ await route('home')
  for(let path of ['core','data','ai']){
    await route(path)
    let box=q('[data-topic]');assert(box,'Missing topic')

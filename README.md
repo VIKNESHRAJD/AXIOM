@@ -7,7 +7,7 @@
 
 [Live site](https://vikneshrajd.github.io/AXIOM/) · [First experiment](docs/GUIDE.md) · [Contribute](CONTRIBUTING.md) · [Build notes](docs/RELEASE.md)
 
-This source distribution is **4.8.0** (CAREER candidate until reviewed and tagged). The hosted version can differ. Check the version in the header or browser title.
+This source distribution is **4.8.0** (CAREER candidate until reviewed and tagged). The hosted version can differ. Check the version in the header or browser title. The bare URL opens Home; direct hash links open individual workspaces.
 
 ![Three rotating course paths in the AXIOM learning universe](docs/screens/universe.png)
 

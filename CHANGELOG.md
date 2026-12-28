@@ -1,5 +1,7 @@
 # AXIOM V4.8.0 — CAREER (candidate)
 
+Default startup opens Home instead of the Compiler. Explicit links still open their requested workspaces.
+
 Added three role-specific preparation paths, evidence dashboard, five-test Arena shortcuts, SQL fixtures, timed written interviews with self-assessment rubrics and a portfolio checklist. No automated hiring or ATS score.
 
 # AXIOM V4.7.0 — TENSOR (candidate)

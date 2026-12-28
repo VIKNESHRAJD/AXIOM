@@ -23,7 +23,8 @@ with sync_playwright() as api:
         page.on('pageerror',lambda e:errors.append(str(e)))
         started=perf_counter()
         page.goto(url)
-        page.locator('#nxrun').wait_for(state='visible')
+        page.locator('.vista h1').wait_for(state='visible')
+        assert page.locator('.topnav button[data-go=home]').get_attribute('aria-current')=='page'
         startup=perf_counter()-started
         page.evaluate("""localStorage.setItem('axiom-v1',JSON.stringify({done:{kept:true},notes:{old:'saved'}}))""")
         page.reload()

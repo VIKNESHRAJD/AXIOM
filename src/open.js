@@ -99,13 +99,15 @@ function storageAlertOpen() {
   warning.append(close)
   document.body.append(warning)
 }
+// A bare URL is the Home screen; explicit deep links keep their destinations.
+function routePath480(hash){return String(hash||"").replace(/^#\/?/,"")||"home"}
 let announcedRoute433 = null
 function announceOpen() {
   const title = document.querySelector('#app h1')?.textContent || 'Workspace'
   document.querySelector('#routeOpen').textContent = title
   document.title = title + ' · AXIOM V4.8.0'
   document.querySelectorAll('#app button[title]:empty').forEach(b=>b.setAttribute('aria-label',b.title))
-  const route=location.hash.replace(/^#\/?/,'')||'nexus/compiler'
+  const route=routePath480(location.hash)
   document.querySelectorAll('nav button[data-go]').forEach(b=>{
     if(b.dataset.go===route)b.setAttribute('aria-current','page')
     else b.removeAttribute('aria-current')
