@@ -1,16 +1,16 @@
-# SCHOLAR review and deployment
+# ACADEMIA review and deployment
 
-Apply this patch on the existing V4.3.3 review branch while PR #5 is open. It adds a second commit to the same PR rather than deploying to main.
+V4.9.0 is based on V4.8.1 LUCID. Use a fresh review branch from the merged V4.8.1 main branch. Do not force push or rewrite previous release history.
 
 ```bash
 (
 set -e
 cd "$HOME/DataScience/AXIOM-431-review"
-git switch release/open-431
-git fetch origin
-git merge --ff-only origin/release/open-431
 test -z "$(git status --porcelain)"
-patch="$HOME/Downloads/AXIOM-v4.8.1-lucid.patch"
+git fetch origin
+git switch -c release/academia-490 origin/main
+grep -q '^version: "4.8.1"$' CITATION.cff
+patch="$HOME/Downloads/AXIOM-v4.9.0-academia.patch"
 test -f "$patch"
 git apply --check --index "$patch"
 git apply --index "$patch"
@@ -23,11 +23,15 @@ git diff --cached --stat
 )
 ```
 
-Review the changed files, then commit and push to the existing branch. CI runs on the same PR.
+If the branch already exists, switch to it instead. If CITATION.cff already reports version 4.9.0 and the ACADEMIA source exists, do not apply the patch again; verify the build and tests.
+
+Review the changed files, then commit and push to the new branch.
 
 ```bash
-git commit -m "V4.8.1 LUCID - Glass interface"
-git push origin release/open-431
+git commit -m "V4.9.0 ACADEMIA - Scientific research workspace"
+python3 scripts/package.py
+python3 scripts/verify_release.py
+git push -u origin release/academia-490
 ```
 
-After the complete browser matrix passes and the maintainer approves, merge via GitHub. Verify GitHub Pages against the merged commit. Package from a clean committed tree using `python3 scripts/package.py`, then verify `(cd dist && shasum -a 256 -c SHA256SUMS.txt)`. Tag the reviewed version v4.8.1 only after verification. Preserve v4.3.0+open and prior history.
+Open a pull request into main. After the full browser matrix passes and the maintainer approves, merge via GitHub. Verify GitHub Pages against the merged commit. Package from a clean committed tree, then check the artifact checksums. Tag the reviewed version v4.9.0 only after verification. Preserve earlier tags and history.

@@ -1,3 +1,7 @@
+# AXIOM V4.9.0 — ACADEMIA (candidate)
+
+Added an offline research workspace with eight modules, numerical inference, model evaluation, paired ablation with Holm adjustment, manual literature matrix, protocol and reproducibility records. Added research export/import and integrated progress backup. Preserved LUCID and the Home route.
+
 # AXIOM V4.8.1 — LUCID (candidate)
 
 Rounded glass surfaces, aligned cards, grouped navigation, reorganized Home workspace shortcuts, compact Mission Control sections, rounded Atlas nodes and press/hover/focus feedback. Home remains the default route. No curriculum or simulation changes.

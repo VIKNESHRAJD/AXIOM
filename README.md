@@ -7,7 +7,7 @@
 
 [Live site](https://vikneshrajd.github.io/AXIOM/) · [First experiment](docs/GUIDE.md) · [Contribute](CONTRIBUTING.md) · [Build notes](docs/RELEASE.md)
 
-This source distribution is **4.8.1** (LUCID candidate until reviewed and tagged). The hosted version can differ. Check the version in the header or browser title. The bare URL opens Home; direct hash links open individual workspaces.
+This source distribution is **4.9.0** (ACADEMIA candidate until reviewed and tagged). The hosted version can differ. Check the version in the header or browser title. The bare URL opens Home; direct hash links open individual workspaces.
 
 ![Three rotating course paths in the AXIOM learning universe](docs/screens/universe.png)
 
@@ -21,6 +21,7 @@ Open **index.html** from the extracted archive. In Compiler, run the Python sum 
 | Data Science | Quantum → Confidence intervals | Compare 40 simulated intervals against the mean, then open the numerical table. |
 | AI Engineering | Helix → Forward → Backpropagate → Apply update | Track one weight, prediction and mean loss. |
 | Programming | Compiler, Arena and Forge | Replay marked variables, solve challenges or query an in-memory SQL database. |
+| Research | Academia | Plan experiments, compute uncertainty, compare matched ablations and record reproducibility evidence. |
 | Practice | Singularity → Pulse | Pick a track, answer six questions and retry mistakes. Interviews use self-assessment. |
 
 ![Confidence intervals plotted with the coverage summary and controls](docs/screens/quantum.png)
@@ -87,3 +88,7 @@ Open `#/tensor` to inspect eight numerical experiments. See [the Tensor notes](d
 Open `#/career` for role-specific practice, coding and SQL exercises, timed written mock interviews and portfolio review. See [Career notes](docs/CAREER.md).
 
 LUCID standardizes card corners, spacing, keyboard focus and pointer feedback in light and dark appearances.
+
+### ACADEMIA — scientific research workspace
+
+Open Academia from Home, Menu or the main navigation. Eight modules cover protocol drafting, two-sided t-tests, probability and sampling, approximate sample-size planning, binary model evaluation, matched-seed ablation, literature notes and reproducibility records. User-entered evidence stays local; synthetic examples are clearly marked. See [Academia guide](docs/ACADEMIA.md).

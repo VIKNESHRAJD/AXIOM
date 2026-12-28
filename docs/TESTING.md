@@ -58,3 +58,7 @@ The pure planner tests exercise all three paths and four study budgets, date rol
 `node tests/career.cjs` checks role/language evidence, local state validation and all three SQL reference results using Python SQLite. The browser suite checks resume of mock drafts, direct Arena launch and prefilled Forge SQL without requiring network.
 
 Home startup: bare URL, empty hash, explicit Home and Compiler links are checked; the active Home navigation and accessibility announcement use the same route resolver.
+
+## ACADEMIA 4.9.0
+
+The research unit tests check reference numerical results, deterministic samples, classification ties and edge cases, matched-seed inputs, correction for multiple comparisons, and normalized storage. The browser suite opens all eight research modules, checks computed output, rejects invalid input, records results, and confirms persistence and viewport width. Real study assumptions and externally reported papers require human review.
