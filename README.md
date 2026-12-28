@@ -7,7 +7,7 @@
 
 [Live site](https://vikneshrajd.github.io/AXIOM/) · [First experiment](docs/GUIDE.md) · [Contribute](CONTRIBUTING.md) · [Build notes](docs/RELEASE.md)
 
-This source distribution is **4.8.0** (CAREER candidate until reviewed and tagged). The hosted version can differ. Check the version in the header or browser title. The bare URL opens Home; direct hash links open individual workspaces.
+This source distribution is **4.8.1** (LUCID candidate until reviewed and tagged). The hosted version can differ. Check the version in the header or browser title. The bare URL opens Home; direct hash links open individual workspaces.
 
 ![Three rotating course paths in the AXIOM learning universe](docs/screens/universe.png)
 
@@ -85,3 +85,5 @@ Open `#/tensor` to inspect eight numerical experiments. See [the Tensor notes](d
 ## Career placement workspace
 
 Open `#/career` for role-specific practice, coding and SQL exercises, timed written mock interviews and portfolio review. See [Career notes](docs/CAREER.md).
+
+LUCID standardizes card corners, spacing, keyboard focus and pointer feedback in light and dark appearances.

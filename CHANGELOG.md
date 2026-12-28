@@ -1,3 +1,7 @@
+# AXIOM V4.8.1 — LUCID (candidate)
+
+Rounded glass surfaces, aligned cards, grouped navigation, reorganized Home workspace shortcuts, compact Mission Control sections, rounded Atlas nodes and press/hover/focus feedback. Home remains the default route. No curriculum or simulation changes.
+
 # AXIOM V4.8.0 — CAREER (candidate)
 
 Default startup opens Home instead of the Compiler. Explicit links still open their requested workspaces.

@@ -1,3 +1,7 @@
+# AXIOM V4.8.1 — LUCID
+
+Original rose glass styling, grouped navigation, rounded cards and accessible feedback. See [LUCID notes](LUCID.md). Run full CI before tagging.
+
 # AXIOM V4.8.0 — CAREER
 
 Role-specific preparation, practice and self-reviewed interviews. See [Career notes](CAREER.md). Run full CI before tagging v4.8.0.
