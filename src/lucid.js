@@ -1,5 +1,5 @@
 // Delegated pointer feedback works across rendered routes. Do not intercept navigation or gestures.
-const lucidSurfaces481='.labcard,.track,.route,.lucidCard481,.careerMetric480,.atlas-detail,.level,.scholarPanel,.atlas-node,.infPanel500,.infTile500,.infMetric500,.infJourney500'
+const lucidSurfaces481='.labcard,.track,.route,.lucidCard481,.careerMetric480,.atlas-detail,.level,.scholarPanel,.atlas-node,.infPanel500,.infTile500,.infMetric500,.infJourney500,.gePanel510,.geSkillCard510,.geMetric510,.geDay510'
 function lucidPoint481(x,y,box){
  return [Math.max(0,Math.min(100,100*(x-box.left)/Math.max(1,box.width))),Math.max(0,Math.min(100,100*(y-box.top)/Math.max(1,box.height)))]
 }

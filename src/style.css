@@ -640,3 +640,62 @@ body.dark .academia490{--ac-rose:#ff76ad;--ac-teal:#59e1ce;--ac-violet:#bf9cfb;-
 
 .infNode500:focus-visible{outline:2px solid var(--inf-rose);outline-offset:5px;border-radius:20px}
 @media(max-width:580px){.infHero500 h1{margin:12px 0}.infHero500 p{font-size:.9rem}.infHero500{padding:22px}.infHero500 .infActions500 button{font-size:.86rem;padding:10px 13px}}
+
+/* GENOME: skill graph and evidence-first personal learning workspace. */
+.genome510{--ge-rose:var(--blue);max-width:1440px}
+.geHero510,.gePanel510,.geMetric510,.geSkillCard510,.geDay510,.geProjectList510 button{
+ border:1px solid var(--lucid-rim);border-radius:26px;background:var(--pane);min-width:0;
+ box-shadow:inset 0 1px 0 var(--lucid-highlight),0 15px 42px rgba(170,35,91,.065);overflow-wrap:anywhere
+}
+.geHero510{display:grid;grid-template-columns:minmax(0,1fr) minmax(130px,260px);gap:28px;align-items:center;padding:clamp(22px,4vw,56px);background:radial-gradient(ellipse at 95% 0,rgba(242,45,116,.23),transparent 65%),var(--pane)}
+.geHero510 small{font-weight:700;color:var(--ge-rose);letter-spacing:.12em;font-size:.76rem}
+.geHero510 h1{font-size:clamp(2.25rem,6vw,5.15rem);line-height:.98;letter-spacing:-.065em;margin:18px 0}.geHero510 h1 em{color:var(--ge-rose);font-family:Georgia,serif;font-weight:400}
+.geHero510 p{max-width:660px;color:var(--muted);line-height:1.55;margin-bottom:20px}
+.geHelix510{position:relative;height:290px;border-radius:50%;background:radial-gradient(ellipse,rgba(244,78,145,.14),transparent 70%);perspective:500px;transform:rotate(20deg)}
+.geHelix510 i{--h:calc(var(--i)*36deg);position:absolute;left:50%;top:calc(5% + var(--i)*7.9%);width:80%;height:4px;transform:translateX(-50%) rotateY(var(--h));transform-style:preserve-3d;background:linear-gradient(90deg,#f14783,#d68bfa,#23c5b4);border-radius:9px;box-shadow:0 0 12px rgba(245,50,145,.5);animation:geTurn510 13s linear infinite}
+.geHelix510 i b{position:absolute;width:21px;height:21px;top:-9px;border-radius:50%;background:radial-gradient(circle at 32% 23%,white,#ff548c 35%,#702749 90%);box-shadow:0 0 18px #ff73ad}
+.geHelix510 i b:last-child{right:0;background:radial-gradient(circle at 32% 23%,white,#45d4c3 35%,#185557 90%);box-shadow:0 0 18px #45d4c3}
+@keyframes geTurn510{from{transform:translateX(-50%) rotateY(var(--h))}to{transform:translateX(-50%) rotateY(calc(var(--h) + 360deg))}}
+@media(prefers-reduced-motion:reduce){.geHelix510 i{animation:none}}
+.gePanel510{padding:clamp(16px,2.4vw,30px);margin-bottom:16px}
+.gePanel510 h2{font-size:clamp(1.3rem,2.5vw,2rem);letter-spacing:-.04em;margin:0 0 18px;line-height:1.15}
+.gePanel510 h3,.geSkillCard510 h3{font-size:1.13rem;line-height:1.3;margin:13px 0 8px;letter-spacing:-.025em}
+.gePanel510 p{font-size:.88rem;line-height:1.55;margin:10px 0 14px}
+.gePanel510 button{min-height:40px;white-space:normal;overflow-wrap:anywhere}
+.geMetrics510,.geMiniMetrics510{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:16px}
+.geMiniMetrics510{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.geMetric510{padding:19px;display:grid;gap:6px;border-radius:22px}.geMetric510 b{color:var(--ge-rose);font-size:clamp(1.1rem,2.8vw,2.05rem);line-height:1.14;font-variant-numeric:tabular-nums;letter-spacing:-.04em}.geMetric510 span{font-size:.78rem;color:var(--muted)}
+.geSplit510{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:16px;align-items:start}.geGraphSplit510{grid-template-columns:minmax(0,1.8fr) minmax(0,1fr)}
+.geCards510{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.geSkillCard510{padding:18px;border-radius:20px;display:flex;flex-direction:column;gap:3px;background:var(--panel);border-top:3px solid var(--ge-track)}.geSkillCard510 p{flex:1;color:var(--muted);font-size:.82rem}
+.geTrack510{display:inline-flex;gap:6px;align-items:center;font-size:.72rem;font-weight:700;letter-spacing:.04em;color:var(--muted)}.geTrack510:before{content:'';width:9px;height:9px;border-radius:50%;background:var(--ge-track);box-shadow:0 0 9px var(--ge-track)}
+.geDiscipline510{padding:8px 0 12px;border-bottom:1px solid var(--line)}.geDiscipline510:last-child{border-bottom:0}.geDiscipline510 h3{margin:0 0 10px}
+.geMeter510{display:grid;gap:6px;margin:10px 0}.geMeter510>div{display:flex;justify-content:space-between;gap:7px;font-size:.8rem}.geMeter510 small{color:var(--muted);font-size:.75rem}
+.genome510 progress{width:100%;height:8px;border:0;border-radius:8px;accent-color:var(--ge-track,var(--ge-rose));overflow:hidden}.genome510 progress::-webkit-progress-bar{background:var(--soft)}.genome510 progress::-webkit-progress-value{background:var(--ge-track,var(--ge-rose));border-radius:8px}
+.geGraphTools510{display:flex;align-items:center;flex-wrap:wrap;gap:12px;justify-content:space-between}.geGraphTools510 .acField490{margin-bottom:8px;min-width:150px}.geGraphTools510 button[aria-pressed=true],.geProjectList510 button[aria-pressed=true]{background:var(--soft);border-color:var(--ge-rose);color:var(--ge-rose)}
+.geMap510{position:relative;height:470px;border:1px solid var(--lucid-rim);border-radius:22px;background:radial-gradient(ellipse at 50% 40%,rgba(243,55,132,.10),transparent 72%),radial-gradient(circle,var(--lucid-rim) 1px,transparent 1.5px);background-size:auto,18px 18px;overflow:hidden}
+.geMap510.geOrbit510{touch-action:none;cursor:grab}.geMap510.geOrbit510:active{cursor:grabbing}.geMap510 svg,.geMap510 #geNodes{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.geMap510 line{stroke:var(--ge-rose);stroke-opacity:.28;stroke-width:1.2px;vector-effect:non-scaling-stroke}.geMap510 line.geActiveEdge510{stroke-opacity:.9;stroke-width:2px}
+.geMap510 button.geNode510{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;gap:5px;min-height:36px;padding:3px 7px;border-radius:13px;pointer-events:auto;background:var(--pane);border:1px solid var(--lucid-rim);color:var(--ink);white-space:nowrap;font-size:.68rem;box-shadow:0 3px 13px rgba(0,0,0,.07)}
+.geNode510 i{flex:0 0 var(--ge-size);height:var(--ge-size);border-radius:50%;background:radial-gradient(circle at 28% 25%,#fff,var(--ge-track) 40%,#472847 93%);box-shadow:0 0 10px var(--ge-track);border:1px solid #ffffff75}
+.geMap510 button.geNode510[aria-pressed=true]{border-color:var(--ge-rose);box-shadow:0 0 0 2px var(--ge-rose),0 0 17px rgba(239,77,144,.2)}
+.geMap510 button.geNode510:focus-visible{outline:2px solid var(--ge-rose);outline-offset:3px}
+.geMapLegend510{display:flex;flex-wrap:wrap;gap:13px;margin:12px 0;font-size:.75rem;color:var(--muted)}.geMapLegend510 span{display:flex;align-items:center;gap:5px}.geMapLegend510 i{width:9px;height:9px;display:inline-block;background:var(--ge-track);border-radius:50%}
+.genome510 [hidden]{display:none!important}
+.geChips510,.geChapterList510{display:flex;flex-wrap:wrap;gap:7px}.geChapterList510{flex-direction:column;align-items:stretch}.geChapterList510 button{text-align:left;font-size:.83rem}
+.geQuestion510 h3{font-size:1.35rem;line-height:1.4;margin:14px 0 20px}.geQuestion510>small{color:var(--ge-rose);font-weight:700}
+.geAnswers510{display:grid;gap:10px;margin-bottom:14px}.geAnswers510 button{display:grid;grid-template-columns:29px minmax(0,1fr);gap:10px;align-items:center;text-align:left;border-radius:17px;min-height:58px;font-size:.9rem;padding:12px 14px}.geAnswers510 button strong{display:grid;place-items:center;border-radius:10px;background:var(--soft);height:29px}
+.geAnswers510 button:disabled{opacity:1;cursor:default}.geCorrect510{border:1px solid #2cae94!important;background:rgba(32,185,151,.10)!important;color:var(--ink)!important}.geWrong510{border:1px solid #e85d7d!important;background:rgba(239,72,120,.10)!important;color:var(--ink)!important}
+.geFeedback510{padding:16px;border-radius:19px;margin:14px 0}.geFeedback510 p{margin:7px 0}.geFeedback510 small{font-size:.78rem;color:var(--muted)}
+.geDay510{padding:12px 16px;border-radius:18px;margin:8px 0;background:var(--panel)}.geDay510 summary{cursor:pointer;display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap;min-height:34px}.geDay510 summary span{color:var(--muted);font-size:.76rem}
+.geTask510{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:11px 0;border-top:1px solid var(--line)}.geTask510 label{display:flex;align-items:flex-start;gap:9px;font-size:.85rem;line-height:1.4;cursor:pointer}.geTask510 input{accent-color:var(--ge-rose);flex:0 0 18px;width:18px;height:18px;margin:1px 0 0}.geTask510 button{flex:0 0 auto;font-size:.78rem}
+.geProjectList510{display:grid;gap:10px}.geProjectList510 button{display:grid;gap:4px;text-align:left;padding:15px;border-radius:17px;min-height:70px}.geProjectList510 button span,.geProjectList510 button small{font-size:.77rem;color:var(--muted)}.geProjectList510 button strong{font-size:1rem;color:var(--ink)}
+.geMilestones510{margin:16px 0}
+.geLedger510{max-width:100%;overflow:auto;border-radius:17px;border:1px solid var(--lucid-rim);margin:15px 0}.geLedger510 table{width:100%;border-collapse:collapse;white-space:normal;font-size:.83rem;text-align:left}.geLedger510 th,.geLedger510 td{padding:9px 10px;border-bottom:1px solid var(--line)}.geLedger510 th button{font-size:.82rem;text-align:left;padding:7px 9px;border-radius:11px}.geLedger510 td{font-variant-numeric:tabular-nums;white-space:nowrap}
+.geFooter510{font-size:.8rem}.gePanel510.lucidLit481,.geSkillCard510.lucidLit481,.geMetric510.lucidLit481,.geDay510.lucidLit481{box-shadow:0 0 0 2px var(--ge-rose),0 0 25px rgba(236,56,130,.23),inset 0 1px 0 var(--lucid-highlight)}
+@media(hover:hover){.geSkillCard510:hover,.geProjectList510 button:hover{box-shadow:0 8px 25px rgba(236,56,130,.16);border-color:var(--ge-rose)}}
+@media(max-width:1400px){body header .topnav button{padding-inline:8px;font-size:12px}}
+@media(max-width:1200px){body header .topnav{display:none}}
+@media(max-width:900px){.geSplit510,.geGraphSplit510{grid-template-columns:minmax(0,1fr)}.geCards510{grid-template-columns:repeat(2,minmax(0,1fr))}.geMetrics510{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){.geHero510{grid-template-columns:1fr;padding:22px}.geHelix510{display:none}.geHero510 h1{font-size:2.6rem}.geHero510 p{font-size:.88rem}.geCards510{grid-template-columns:1fr}.geMetric510{padding:13px}.geMap510{height:440px}.geMap510 button.geNode510{gap:3px;font-size:.61rem;padding:3px 4px}.geNode510 i{flex-basis:16px;height:16px}.geTask510 button{max-width:100px}.geLedger510 th,.geLedger510 td{padding:7px 5px}.geLedger510 th button{font-size:.75rem;min-width:94px}.gePanel510 h2{margin-bottom:15px}}
+
+.geMapLegend510 span{margin-right:9px}.geMap510.geOrbit510 button.geNode510{min-height:32px}.geMap510.geOrbit510 .geNode510 i{box-shadow:0 0 12px var(--ge-track)}

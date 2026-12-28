@@ -20,7 +20,7 @@ jobs:
       - name: Lint authored helpers
         run: |
           echo 'export default [{rules:{"no-dupe-keys":"error","no-unreachable":"error","no-constant-condition":"error"}}]' > "$RUNNER_TEMP/lint.mjs"
-          npx --yes eslint@9.39.1 --config "$RUNNER_TEMP/lint.mjs" src/open.js src/academia.js src/infinity.js tests/*-browser.js
+          npx --yes eslint@9.39.1 --config "$RUNNER_TEMP/lint.mjs" src/open.js src/academia.js src/infinity.js src/genome-data.js src/genome.js tests/*-browser.js
       - run: python3 scripts/package.py
       - run: python3 scripts/verify_release.py
       - uses: actions/upload-artifact@v4
@@ -33,8 +33,8 @@ jobs:
         with:
           name: AXIOM-OPEN
           path: |
-            dist/AXIOM-V5.0.0-OPEN.zip
-            dist/AXIOM-V5.0.0.html
+            dist/AXIOM-V5.1.0-OPEN.zip
+            dist/AXIOM-V5.1.0.html
             dist/SHA256SUMS.txt
             dist/EVIDENCE.json
           retention-days: 7

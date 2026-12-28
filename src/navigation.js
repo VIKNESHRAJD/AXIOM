@@ -8,14 +8,14 @@ function nexus(sid){
  const btn=(key,title,txt)=>`<button id="nx-${key}" aria-label="${title}" title="${title}">${txt||ico(key)}</button>`;
  document.body.classList.add('nxmode');
  app.innerHTML=`<div class="nx"><div class="nxbar">
- <button class="nxbrand" data-go="home" aria-label="AXIOM home">${ico('prism')}AXIOM<span> / </span><b>V5.0.0</b></button>
+ <button class="nxbrand" data-go="home" aria-label="AXIOM home">${ico('prism')}AXIOM<span> / </span><b>V5.1.0</b></button>
  <nav aria-label="Interactive laboratories">${[['Compiler','compiler'],['Helix','helix'],['Singularity','singularity'],['Orbit','orbit39'],['Matrix','matrix38'],['Quantum','quantum'],['Neuron','neuron'],['Arena','arena'],['Cortex','cortex'],['Sandbox','sandbox'],['Observatory','observatory'],['Synapse','synapse'],['Vector','descent'],['Chronos','sort'],['Kernel','cpu'],['Forge','forge'],['Prism','studio/sort']].map(([g,x])=>`<button data-go="${g==='Prism'?x:'nexus/'+x}" class="${g===group?'active':''}">${ico(g==='Compiler'?'forge':g==='Helix'?'kernel':g==='Singularity'?'prism':g==='Orbit'?'kernel':g==='Matrix'?'kernel':g==='Quantum'?'vector':g==='Neuron'?'kernel':g==='Arena'?'forge':g==='Cortex'?'vector':g==='Sandbox'?'prism':g==='Observatory'?'vector':g==='Synapse'?'kernel':g.toLowerCase())}${g}</button>`).join('')}</nav>
  <div class="nxtools"><button id="nx-sound" aria-pressed="${state.sound}">Sound ${state.sound?'on':'off'}</button><button data-go="home">Courses →</button></div></div>
  <div class="nxbody"><div class="nxhead"><div><small>${group} &nbsp; / &nbsp; ${id==='forge'?'Code editor':'Interactive lab'}</small><h1>${ext?.[1]||m?.[1]||'Programming playground'}</h1></div>
  <div class="nxchoose"><select id="nx-select" aria-label="Choose experiment">${Object.entries({...extra,...nxCatalog}).map(([k,v])=>`<option value="${k}" ${k===(ext?sid:id)?'selected':''}>${v[0]} · ${v[1]}</option>`).join('')}<option value="forge" ${m||ext?'':'selected'}>Forge · Code editor</option></select>
  ${btn('expand','Toggle focus mode')}</div></div>
  <div id="nxwork"></div></div>
- <div class="nxfoot"><span>AXIOM &nbsp; V5.0.0 &nbsp; / &nbsp; OPEN</span><button data-go="labs">All labs ↗</button><button data-go="progress">My progress ↗</button><button data-go="scholar">Scholar ↗</button><button data-go="mentor">Mentor ↗</button><button data-go="architect">Architect ↗</button><button data-go="tensor">Tensor ↗</button><button data-go="career">Career ↗</button><button data-go="academia">Academia ↗</button><button data-go="infinity">Infinity ↗</button><button data-go="settings">Settings ↗</button></div></div>`;
+ <div class="nxfoot"><span>AXIOM &nbsp; V5.1.0 &nbsp; / &nbsp; OPEN</span><button data-go="labs">All labs ↗</button><button data-go="progress">My progress ↗</button><button data-go="scholar">Scholar ↗</button><button data-go="mentor">Mentor ↗</button><button data-go="architect">Architect ↗</button><button data-go="tensor">Tensor ↗</button><button data-go="career">Career ↗</button><button data-go="academia">Academia ↗</button><button data-go="infinity">Infinity ↗</button><button data-go="genome">Genome ↗</button><button data-go="settings">Settings ↗</button></div></div>`;
  let clean=[],root=$n('.nx'),work=$n('#nxwork');
  cleanup=()=>{clean.forEach(fn=>fn());document.body.classList.remove('nxmode')};
  const on=(k,fn)=>$n('#nx-'+k).onclick=fn;

@@ -66,3 +66,7 @@ The research unit tests check reference numerical results, deterministic samples
 ## INFINITY 5.0.0
 
 `node tests/infinity.cjs` checks destination uniqueness, journey routes, projected map geometry, limits and session accounting. The browser suite checks navigation, pinning, a journey checkbox, 3D rotation and focus session persistence.
+
+## GENOME 5.1.0
+
+`node tests/genome.cjs` checks chapter coverage, question contracts, prerequisite acyclicity, evidence counts, review schedules, guarded state normalization, sprint budgets and projection limits. Browser tests cover the skill map, diagnostics, planning, project notes and preservation of the existing Infinity record.

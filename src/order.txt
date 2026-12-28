@@ -22,4 +22,6 @@ career
 lucid
 academia
 infinity
+genome-data
+genome
 routes

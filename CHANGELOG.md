@@ -1,3 +1,7 @@
+# AXIOM V5.1.0 — GENOME (candidate)
+
+Personal skill mapping: 24 domains spanning every existing chapter, interactive 2D/3D graph, 72 original checkpoints with bounded review history, deterministic study sprints, six portfolio blueprints and an evidence ledger. Existing INFINITY, ACADEMIA and learning records remain intact; self-reported activities are not verified mastery.
+
 # AXIOM V5.0.0 — INFINITY (candidate)
 
 Unified learning workspace: actual progress summaries, rotatable eight-node workspace constellation, six cross-discipline guided journeys, searchable destination launchpad, pins and explicit local focus sessions. Existing ACADEMIA, LUCID, offline runtime and legacy progress are retained. No mastery or hiring prediction is inferred from checklists or time.
