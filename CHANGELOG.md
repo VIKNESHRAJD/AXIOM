@@ -1,3 +1,7 @@
+# AXIOM V4.8.0 — CAREER (candidate)
+
+Added three role-specific preparation paths, evidence dashboard, five-test Arena shortcuts, SQL fixtures, timed written interviews with self-assessment rubrics and a portfolio checklist. No automated hiring or ATS score.
+
 # AXIOM V4.7.0 — TENSOR (candidate)
 
 Added eight offline deep-learning experiments: pair merges, attention, convolution, RNN gradients, cosine similarity, optimization, input-selective state space and decoding. No pretrained models or services shipped.

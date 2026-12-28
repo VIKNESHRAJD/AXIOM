@@ -10,7 +10,7 @@ git switch release/open-431
 git fetch origin
 git merge --ff-only origin/release/open-431
 test -z "$(git status --porcelain)"
-patch="$HOME/Downloads/AXIOM-v4.7.0-tensor.patch"
+patch="$HOME/Downloads/AXIOM-v4.8.0-career.patch"
 test -f "$patch"
 git apply --check --index "$patch"
 git apply --index "$patch"
@@ -26,8 +26,8 @@ git diff --cached --stat
 Review the changed files, then commit and push to the existing branch. CI runs on the same PR.
 
 ```bash
-git commit -m "V4.7.0 TENSOR - Deep learning studio"
+git commit -m "V4.8.0 CAREER - Placement workspace"
 git push origin release/open-431
 ```
 
-After the complete browser matrix passes and the maintainer approves, merge via GitHub. Verify GitHub Pages against the merged commit. Package from a clean committed tree using `python3 scripts/package.py`, then verify `(cd dist && shasum -a 256 -c SHA256SUMS.txt)`. Tag the reviewed version v4.7.0 only after verification. Preserve v4.3.0+open and prior history.
+After the complete browser matrix passes and the maintainer approves, merge via GitHub. Verify GitHub Pages against the merged commit. Package from a clean committed tree using `python3 scripts/package.py`, then verify `(cd dist && shasum -a 256 -c SHA256SUMS.txt)`. Tag the reviewed version v4.8.0 only after verification. Preserve v4.3.0+open and prior history.

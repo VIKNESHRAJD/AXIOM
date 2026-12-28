@@ -1,3 +1,7 @@
+# AXIOM V4.8.0 — CAREER
+
+Role-specific preparation, practice and self-reviewed interviews. See [Career notes](CAREER.md). Run full CI before tagging v4.8.0.
+
 # AXIOM V4.7.0 — TENSOR
 
 Eight self-contained numerical experiments with saved parameters. See [Tensor notes](TENSOR.md). Run full CI before tagging v4.7.0.

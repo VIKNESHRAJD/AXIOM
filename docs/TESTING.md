@@ -52,3 +52,7 @@ The pure planner tests exercise all three paths and four study budgets, date rol
 ## TENSOR 4.7.0
 
 `node tests/tensor.cjs` checks token round trips, attention normalization and masking, convolution output shapes, finite-difference recurrent gradients, cosine symmetry, loss behaviour, state recurrence and seeded decoding. Browser tests visit all eight tabs and check persistence and viewport width.
+
+## CAREER 4.8.0
+
+`node tests/career.cjs` checks role/language evidence, local state validation and all three SQL reference results using Python SQLite. The browser suite checks resume of mock drafts, direct Arena launch and prefilled Forge SQL without requiring network.

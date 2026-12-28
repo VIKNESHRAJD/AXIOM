@@ -1,5 +1,5 @@
-function arView(work,clean){let language='Python';
- let q=s=>work.querySelector(s),id=0,start=0,watch,active=false,local=[],history=state.arena34||(state.arena34={});
+function arView(work,clean){const career=typeof careerArenaLaunch480!=='undefined'?careerArenaLaunch480:null;if(career)careerArenaLaunch480=null;let language=career?.language==='C++'?'C++':'Python';
+ let q=s=>work.querySelector(s),id=Number.isInteger(career?.id)&&career.id>=0&&career.id<arBank.length?career.id:0,start=0,watch,active=false,local=[],history=state.arena34||(state.arena34={});
  function mount(){
  local.splice(0).forEach(fn=>fn());nxTransfer=null;nxForge(work,local);
  const [level,title,task,hint,follow,cases]=arBank[id];let key='challenge'+id;

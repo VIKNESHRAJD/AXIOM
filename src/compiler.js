@@ -20,6 +20,7 @@ function runtimePolicy432(lang,offlinePython=false){
   return "default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval' blob: "+origin+"; worker-src blob:; connect-src "+(origin||"'none'")+"; object-src 'none'; base-uri 'none'; form-action 'none'";
 }
 function nxForge(work,clean,studio=false){
+ const career=!studio&&typeof careerSQLLaunch480!=='undefined'?careerSQLLaunch480:null;if(career)careerSQLLaunch480=null;
  let starters={
  JavaScript:['const values = input.trim().split(/\\s+/).map(Number);\nlet total = 0;\nfor (const value of values) {\n  total += value;\n}\nconsole.log(total);','3 5 8','16'],
  Python:['values = list(map(int, input().split()))\nprint(sum(values))','3 5 8','16'],
@@ -29,6 +30,7 @@ function nxForge(work,clean,studio=false){
  if(studio){
  starters={Python:['n = int(input())\ntotal = 0\nfor i in range(1, n + 1):\n    total += i\n    # @watch i total\nprint(total)','5','15'],'C++':['#include <iostream>\nusing namespace std;\nint main() {\n    int n, total = 0;\n    cin >> n;\n    for (int i = 1; i <= n; i++) {\n        total += i;\n        // @watch i total\n    }\n    cout << total << endl;\n    return 0;\n}','5','15']}
  }else if(nxTransfer)starters.JavaScript=nxTransfer.sample;
+ if(career)starters.SQL=[career.source,'',career.expected];
  work.innerHTML=`${nxTransfer?'<button style="margin-bottom:12px" data-go="nexus/'+nxTransfer.id+'">← Return to '+nxCatalog[nxTransfer.id][1]+'</button>':''}<div class="nxgrid"><section class="nxstage nxcode"><div class="nxcap"><select aria-label="Language">${Object.keys(starters).map(t=>`<option>${t}</option>`).join('')}</select><button id="nxexample">Reset example</button></div>
  <div class="nxeditor"><pre aria-hidden="true"></pre><textarea spellcheck="false" aria-label="Source code" maxlength="30000"></textarea></div>
  <div class="nxcap"><button id="nxrun">▶ Run code</button><button id="nxstop" disabled>Stop</button><button id="nxfile">Save source ↓</button></div></section>
@@ -89,7 +91,8 @@ function nxForge(work,clean,studio=false){
   if(studio){frames43=[];paint43();get('#nxhelp').textContent=(lang==='Python'?'Python subset · Skulpt · # @watch i total':'C++ subset · JSCPP · // @watch i total (requires cout and endl in scope)')+' — Place watch comments on their own lines after assignments. Replay scalar values after running. Ctrl/⌘ + Enter runs your code. Use the expand icon for focus mode.';return}
   get('#nxhelp').textContent=(lang==='JavaScript'?'Use input for standard input and console.log for output. JavaScript runs locally.':({Python:'Python uses Pyodide.',SQL:'SQL uses a fresh in-memory SQLite database.', 'C++':'JSCPP interprets a teaching subset of C++. Full compiler features are unavailable.'})[lang]+' Requires internet to load the runtime.')+' Run only trusted code. Drafts last until you leave Forge. Execution stops after 4 seconds, excluding setup.'
  }
- sel.onchange=()=>load(false);get('#nxexample').onclick=()=>load(true);load(true);
+ sel.onchange=()=>load(false);get('#nxexample').onclick=()=>load(true);if(career)sel.value='SQL';load(true);
+ if(career)work.insertAdjacentHTML('afterbegin','<button style="margin-bottom:12px" data-go="career">← Return to Career</button>');
  if(studio){
  let base=starters
  function sample43(py,cpp,n,answer){
