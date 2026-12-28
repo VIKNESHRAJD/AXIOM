@@ -713,5 +713,8 @@ body.dark .academia490{--ac-rose:#ff76ad;--ac-teal:#59e1ce;--ac-violet:#bf9cfb;-
 #orPlot{display:flex;gap:2%;align-items:end;height:235px;padding:10px;border:1px solid var(--line);border-radius:22px;margin:18px 0;background:var(--panel)}
 #orPlot>div{flex:1;min-width:0;text-align:center;font-size:.85rem}
 #orPlot i{display:block;border-radius:12px 12px 3px 3px;margin:8px auto;width:85%;max-width:100px;transition:height .22s}
-@media(max-width:850px){.oracle520 .geSplit510{grid-template-columns:1fr}.oracle520 .geHero510{grid-template-columns:1fr}.orLens{display:none}}
+@media(max-width:850px){.oracle520 .geSplit510{grid-template-columns:minmax(0,1fr)}.oracle520 .geHero510{grid-template-columns:1fr}.orLens{display:none}}
 @media(min-width:1201px) and (max-width:1500px){body header .topnav button{padding-inline:6px;font-size:12px}}
+
+.oracle520 :is(.gePanel510,.acField490,select,textarea,input){min-width:0;max-width:100%;box-sizing:border-box}
+.oracle520 select{width:100%;text-overflow:ellipsis}
