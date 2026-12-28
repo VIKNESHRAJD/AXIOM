@@ -18,6 +18,8 @@ const document=item('document'),window=item('window'),location={hash:'#/home'},l
 document.body=item('body');
 const js=fs.readFileSync(process.argv[2]||'index.html','utf8').split('<script>')[1].split('</script>')[0];
 const exercise=()=>{
+for(const hash of ['', '#', '#/']){location.hash=hash;render();assert($('#app').innerHTML.includes('Explore in<br>'))}
+assert.equal(routePath480('#/career'),'career');assert.equal(routePath480('#/nexus/compiler'),'nexus/compiler');
 location.hash='#/os';render();assert($('#app').innerHTML.includes('OS Studio'));
  for(const [id,[policies,fields]] of Object.entries(experiments)){
  fields.forEach((row,i)=>item('#osfield'+i).value=row[1]);

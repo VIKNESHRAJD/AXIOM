@@ -8,20 +8,21 @@ function nexus(sid){
  const btn=(key,title,txt)=>`<button id="nx-${key}" aria-label="${title}" title="${title}">${txt||ico(key)}</button>`;
  document.body.classList.add('nxmode');
  app.innerHTML=`<div class="nx"><div class="nxbar">
- <button class="nxbrand" data-go="home" aria-label="AXIOM home">${ico('prism')}AXIOM<span> / </span><b>V4.3.0+open</b></button>
- <nav>${[['Compiler','compiler'],['Helix','helix'],['Singularity','singularity'],['Orbit','orbit39'],['Matrix','matrix38'],['Quantum','quantum'],['Neuron','neuron'],['Arena','arena'],['Cortex','cortex'],['Sandbox','sandbox'],['Observatory','observatory'],['Synapse','synapse'],['Vector','descent'],['Chronos','sort'],['Kernel','cpu'],['Forge','forge'],['Prism','studio/sort']].map(([g,x])=>`<button data-go="${g==='Prism'?x:'nexus/'+x}" class="${g===group?'active':''}">${ico(g==='Compiler'?'forge':g==='Helix'?'kernel':g==='Singularity'?'prism':g==='Orbit'?'kernel':g==='Matrix'?'kernel':g==='Quantum'?'vector':g==='Neuron'?'kernel':g==='Arena'?'forge':g==='Cortex'?'vector':g==='Sandbox'?'prism':g==='Observatory'?'vector':g==='Synapse'?'kernel':g.toLowerCase())}${g}</button>`).join('')}</nav>
- <div class="nxtools"><button id="nx-sound">Sound ${state.sound?'on':'off'}</button><button data-go="home">Courses →</button></div></div>
+ <button class="nxbrand" data-go="home" aria-label="AXIOM home">${ico('prism')}AXIOM<span> / </span><b>V4.8.1</b></button>
+ <nav aria-label="Interactive laboratories">${[['Compiler','compiler'],['Helix','helix'],['Singularity','singularity'],['Orbit','orbit39'],['Matrix','matrix38'],['Quantum','quantum'],['Neuron','neuron'],['Arena','arena'],['Cortex','cortex'],['Sandbox','sandbox'],['Observatory','observatory'],['Synapse','synapse'],['Vector','descent'],['Chronos','sort'],['Kernel','cpu'],['Forge','forge'],['Prism','studio/sort']].map(([g,x])=>`<button data-go="${g==='Prism'?x:'nexus/'+x}" class="${g===group?'active':''}">${ico(g==='Compiler'?'forge':g==='Helix'?'kernel':g==='Singularity'?'prism':g==='Orbit'?'kernel':g==='Matrix'?'kernel':g==='Quantum'?'vector':g==='Neuron'?'kernel':g==='Arena'?'forge':g==='Cortex'?'vector':g==='Sandbox'?'prism':g==='Observatory'?'vector':g==='Synapse'?'kernel':g.toLowerCase())}${g}</button>`).join('')}</nav>
+ <div class="nxtools"><button id="nx-sound" aria-pressed="${state.sound}">Sound ${state.sound?'on':'off'}</button><button data-go="home">Courses →</button></div></div>
  <div class="nxbody"><div class="nxhead"><div><small>${group} &nbsp; / &nbsp; ${id==='forge'?'Code editor':'Interactive lab'}</small><h1>${ext?.[1]||m?.[1]||'Programming playground'}</h1></div>
  <div class="nxchoose"><select id="nx-select" aria-label="Choose experiment">${Object.entries({...extra,...nxCatalog}).map(([k,v])=>`<option value="${k}" ${k===(ext?sid:id)?'selected':''}>${v[0]} · ${v[1]}</option>`).join('')}<option value="forge" ${m||ext?'':'selected'}>Forge · Code editor</option></select>
  ${btn('expand','Toggle focus mode')}</div></div>
  <div id="nxwork"></div></div>
- <div class="nxfoot"><span>AXIOM &nbsp; V4.3.0+open &nbsp; / &nbsp; OPEN</span><button data-go="labs">All labs ↗</button><button data-go="progress">My progress ↗</button><button data-go="settings">Settings ↗</button></div></div>`;
+ <div class="nxfoot"><span>AXIOM &nbsp; V4.8.1 &nbsp; / &nbsp; OPEN</span><button data-go="labs">All labs ↗</button><button data-go="progress">My progress ↗</button><button data-go="scholar">Scholar ↗</button><button data-go="mentor">Mentor ↗</button><button data-go="architect">Architect ↗</button><button data-go="tensor">Tensor ↗</button><button data-go="career">Career ↗</button><button data-go="settings">Settings ↗</button></div></div>`;
  let clean=[],root=$n('.nx'),work=$n('#nxwork');
  cleanup=()=>{clean.forEach(fn=>fn());document.body.classList.remove('nxmode')};
  const on=(k,fn)=>$n('#nx-'+k).onclick=fn;
- on('sound',()=>{$('#sound').click();$n('#nx-sound').textContent='Sound '+(state.sound?'on':'off')});
+ on('sound',()=>{$('#sound').click();$n('#nx-sound').textContent='Sound '+(state.sound?'on':'off');$n('#nx-sound').setAttribute('aria-pressed',String(state.sound))});
  $n('#nx-select').onchange=e=>go('nexus/'+e.target.value);
- on('expand',()=>{root.classList.toggle('focus');window.scrollTo(0,0)});
+ $n('#nx-expand').setAttribute('aria-pressed','false');
+ on('expand',()=>{const active=root.classList.toggle('focus');$n('#nx-expand').setAttribute('aria-pressed',String(active));window.scrollTo(0,0)});
  if(sid==="compiler"){nxForge(work,clean,true);return}if(sid==="helix"){neuron36(work,clean,true);return}if(sid==="singularity"){singular40(work,clean);return}if(sid==="orbit39"){orbit39(work,clean);return}if(sid==="matrix38"){matrix38(work,clean);return}if(sid==="quantum"){quantum37(work,clean);return}if(sid==="neuron"){neuron36(work,clean);return}if(sid==="arena"){arView(work,clean);return}if(sid==="cortex"){cxView(work,clean);return}if(sid==="sandbox"){nxSandbox(work,clean);return}if(ext){nxExplore(work,clean,sid==="synapse");return}if(!m){nxForge(work,clean);return}
  let restored=nxTransfer?.id===id?nxTransfer:null;nxTransfer=null;
  let p={},frames=[],k=0,playing=0,breaks=new Set(),cam,drag,cv;

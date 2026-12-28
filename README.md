@@ -7,7 +7,7 @@
 
 [Live site](https://vikneshrajd.github.io/AXIOM/) · [First experiment](docs/GUIDE.md) · [Contribute](CONTRIBUTING.md) · [Build notes](docs/RELEASE.md)
 
-This source distribution is **4.3.0+open**. The hosted version can differ. Check the version in the header or browser title.
+This source distribution is **4.8.1** (LUCID candidate until reviewed and tagged). The hosted version can differ. Check the version in the header or browser title. The bare URL opens Home; direct hash links open individual workspaces.
 
 ![Three rotating course paths in the AXIOM learning universe](docs/screens/universe.png)
 
@@ -69,3 +69,21 @@ flowchart LR
 Maintained by [VIKNESHRAJD](https://github.com/VIKNESHRAJD). See [governance](GOVERNANCE.md) and [community standards](CODE_OF_CONDUCT.md). Cite the software using [CITATION.cff](CITATION.cff) and include the exact commit, module and experiment settings.
 
 Original AXIOM work is provided under [MIT](LICENSE). Keep the [third-party notices](THIRD_PARTY_NOTICES.md), [asset credits](assets/CREDITS.md) and embedded notices. Review [dependency provenance](docs/DEPENDENCIES.md) before redistributing a modified build.
+
+## Scholar study workspace
+
+Open Scholar from Home, the menu or the laboratory footer. Choose a path and an estimated daily study budget, generate seven dates, then review suggested topics and record experiments in the project studio. Your local curriculum checkboxes are shared with the existing course pages. Export a Markdown worksheet for classroom use; private notes are deliberately omitted. See [Scholar guide](docs/SCHOLAR.md).
+
+## Mentor and Architect
+
+Open `#/mentor` for adaptive review and `#/architect` for request-flow experiments. See [the learning systems notes](docs/MENTOR-ARCHITECT.md).
+
+## Tensor deep learning studio
+
+Open `#/tensor` to inspect eight numerical experiments. See [the Tensor notes](docs/TENSOR.md) for formulas, assumptions and limits.
+
+## Career placement workspace
+
+Open `#/career` for role-specific practice, coding and SQL exercises, timed written mock interviews and portfolio review. See [Career notes](docs/CAREER.md).
+
+LUCID standardizes card corners, spacing, keyboard focus and pointer feedback in light and dark appearances.

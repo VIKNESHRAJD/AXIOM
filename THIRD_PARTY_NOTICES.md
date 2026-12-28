@@ -18,3 +18,7 @@
 These are inherited distribution files. The Git history reviewed did not establish exact upstream commits for both interpreters or all transitive notices. Hashes identify bytes, not legal clearance. Before public release compare the JSCPP bundle and Skulpt standard library to exact upstream sources, check bundled module licenses, verify the right to license historic code, examples and artwork, update notices, and record any unresolved item in the release review. Do not assume a project-level license covers all transitive works. Retain credit links in Settings.
 
 For an update, record upstream URL, revision and digest, review distribution terms, replace only the appropriate embedded input, update the notice in src/navigation.js, regenerate the inventory and HTML, then rerun offline and compiler checks.
+
+## Maintenance review
+
+See [runtime provenance and security findings](docs/PROVENANCE.md). The downstream JSCPP bundle now contains Lodash 4.18.1; retain its [license](docs/compiler43/Lodash.txt). The original upstream JSCPP distribution matched the V4.3.1 embedded blob; SENTINEL replaces its Lodash module only. The Skulpt runtime includes a build commit; the combined runtime and standard-library bundle has not yet been independently rebuilt. The review is not a statement of full third-party clearance.

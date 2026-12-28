@@ -1,3 +1,37 @@
+# AXIOM V4.8.1 — LUCID (candidate)
+
+Rounded glass surfaces, aligned cards, grouped navigation, reorganized Home workspace shortcuts, compact Mission Control sections, rounded Atlas nodes and press/hover/focus feedback. Home remains the default route. No curriculum or simulation changes.
+
+# AXIOM V4.8.0 — CAREER (candidate)
+
+Default startup opens Home instead of the Compiler. Explicit links still open their requested workspaces.
+
+Added three role-specific preparation paths, evidence dashboard, five-test Arena shortcuts, SQL fixtures, timed written interviews with self-assessment rubrics and a portfolio checklist. No automated hiring or ATS score.
+
+# AXIOM V4.7.0 — TENSOR (candidate)
+
+Added eight offline deep-learning experiments: pair merges, attention, convolution, RNN gradients, cosine similarity, optimization, input-selective state space and decoding. No pretrained models or services shipped.
+
+# AXIOM V4.5.0 — MENTOR / ARCHITECT (candidate)
+
+Merged adaptive revision, spaced review, topic accuracy and lesson recommendations with an interactive capacity, cache, failure and queue simulator. Local-only evidence and deterministic model; no production benchmarking.
+
+# AXIOM V4.4.0 — SCHOLAR (candidate)
+
+Introduce a local seven-day study planner for all three learning paths, shared curriculum review checkboxes, six practical projects with criteria, notes, and a downloadable worksheet that omits private notes. Existing simulations and runtimes are unchanged.
+
+# AXIOM V4.3.3 — EVIDENCE (candidate)
+
+Add curriculum and quiz contract checks, keyboard route focus and current navigation semantics, a standalone size budget, byte-level archive verification, and browser timing reports. Preserve existing content, runtimes and progress.
+
+# AXIOM V4.3.2 — SENTINEL (candidate)
+
+Replace the legacy Lodash module in JSCPP with the identified 4.18.1 upstream distribution. Restrict offline runtimes to no external network sources; guard worker messages, source size, and teardown. Add compatibility and security regression checks. See [provenance](docs/PROVENANCE.md) and [security limits](SECURITY.md).
+
+# AXIOM V4.3.1 — OPEN Maintenance (candidate)
+
+Added visible Webb image attribution, upstream runtime provenance and a clean-commit release packager. No curriculum, interpreter, progress key or simulation changes. See [maintenance review](docs/PROVENANCE.md) for remaining runtime security and licensing work.
+
 # AXIOM V4.3.0 — OPEN (4.3.0+open)
 
 Added reproducible source assembly, guarded storage reads, keyboard focus and announcements, a numerical confidence-interval table, community guides and release automation. Preserves the prior COMPILER build and Pulse correction. See [release notes](docs/RELEASE.md).

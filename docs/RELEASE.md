@@ -1,20 +1,23 @@
-# AXIOM V4.3.0 — OPEN
+# AXIOM V4.8.1 — LUCID
 
-**Build 4.3.0+open** · proposed distribution tag v4.3.0+open
+Original rose glass styling, grouped navigation, rounded cards and accessible feedback. See [LUCID notes](LUCID.md). Run full CI before tagging.
 
-OPEN packages the existing COMPILER release for contributors and learners. The earlier v4.3.0 ref remains unchanged. Semantic Versioning ignores build metadata in precedence. This is a distinct named build, not a higher semantic version.
+# AXIOM V4.8.0 — CAREER
 
-- Inspect the original interval endpoints and coverage flags as a table in Quantum.
-- Use visible keyboard focus, route announcements and a skip action. Previously malformed progress records are no longer automatically replaced at startup.
-- Rebuild the standalone HTML from smaller source files and local assets. Check software behavior, dependency digests and browser scenarios from the repository.
-- Try a classroom workshop using the student guide and feedback protocol.
+Role-specific preparation, practice and self-reviewed interviews. See [Career notes](CAREER.md). Run full CI before tagging v4.8.0.
 
-The default route remains Compiler. No new account, tracking service or progress key is required. The prior Pulse scoring fix, HELIX, programming workspaces and earlier courses are retained. Back up progress before changing origin. Stored state under a downloaded file might not appear at another path.
+# AXIOM V4.7.0 — TENSOR
 
-## Assets
+Eight self-contained numerical experiments with saved parameters. See [Tensor notes](TENSOR.md). Run full CI before tagging v4.7.0.
 
-AXIOM-V4.3.0-OPEN.zip contains the full project. AXIOM-V4.3.0.html is the standalone learner build. Check SHA256SUMS.txt before extracting. The same HTML filename was previously used for COMPILER, so use a fresh directory. Read [upgrade and rollback](DEPLOY.md).
+# AXIOM V4.5.0 — MENTOR / ARCHITECT
 
-## Known limitations
+Combined adaptive review and architecture simulation. Preserves SCHOLAR, curriculum and labs. See [learning systems notes](MENTOR-ARCHITECT.md).
 
-Inline assets keep the file large. Browser storage is origin-dependent. Some diagrams remain pointer-oriented. Python and C++ interpreters implement subsets. Legacy original-language examples should be reviewed before running. Original image downloads and selected Forge runtimes may need connectivity. Hosted CI and deployment are separate publication steps. Review [test scope](TESTING.md) and [license provenance](../THIRD_PARTY_NOTICES.md) before publishing.
+Run the full browser matrix and release verification before tagging v4.5.0.
+
+# AXIOM V4.4.0 — SCHOLAR
+
+A local guided study workspace on top of the existing learning paths. Choose a path and daily budget, create a seven-day calendar, review curriculum topics, complete practical project checklists and export classroom worksheets. Existing simulations and runtimes are unchanged. No cloud classroom, automatic grading or certified mastery. See [Scholar guide](SCHOLAR.md).
+
+Run the full browser matrix and release verification before tagging v4.4.0.

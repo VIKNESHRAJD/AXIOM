@@ -1,19 +1,67 @@
-"""Create deterministic artifacts from a clean Git tree."""
-import hashlib, subprocess, zipfile, os
-from pathlib import Path
-os.chdir(Path(__file__).resolve().parents[1])
-out=Path('dist')
-out.mkdir(exist_ok=True)
-stem='AXIOM-V4.3.0'
-html=out/(stem+'.html')
-archive=out/(stem+'-OPEN.zip')
-html.write_bytes(Path('index.html').read_bytes())
-files=subprocess.check_output(['git','ls-files','-z']).decode().split('\0')
-with zipfile.ZipFile(archive,'w') as z:
-    for p in sorted(filter(None,files)):
-        if p.startswith(('docs/','src/','examples/','tests/','scripts/','assets/','.github/')) or p in ['index.html','LICENSE','.gitignore','.editorconfig','.gitattributes','CITATION.cff','download-images.sh'] or ('/' not in p and p.endswith('.md')):
-            assert not Path(p).is_symlink()
-            info=zipfile.ZipInfo(stem+'-OPEN/'+p)
-            info.external_attr=0o100644<<16
-            z.writestr(info,Path(p).read_bytes(),zipfile.ZIP_DEFLATED)
-(out/'SHA256SUMS.txt').write_text(''.join(hashlib.sha256(p.read_bytes()).hexdigest()+'  '+p.name+'\n' for p in [archive,html]))
+"""Package only a clean committed tree; never include untracked local files."""
+import hashlib
+import os
+import subprocess
+import sys
+import tempfile
+import zipfile
+from pathlib import Path, PurePosixPath
+
+ROOT = Path(__file__).resolve().parents[1]
+STEM = 'AXIOM-V4.8.1'
+PREFIXES = ('docs/', 'src/', 'examples/', 'tests/', 'scripts/', 'assets/embedded/', '.github/')
+ROOT_FILES = {'index.html', 'LICENSE', '.gitignore', '.editorconfig',
+              '.gitattributes', 'CITATION.cff', 'download-images.sh', 'assets/CREDITS.md'}
+
+def git(*args):
+    return subprocess.check_output(['git', *args], cwd=ROOT)
+
+def selected(path):
+    return path in ROOT_FILES or path.startswith(PREFIXES) or ('/' not in path and path.endswith('.md'))
+
+def safe_path(path):
+    parts = PurePosixPath(path).parts
+    return (not path.startswith('/') and '\\' not in path and '..' not in parts
+            and not any(p.startswith('.env') or p.lower().endswith(('.pem', '.key', '.sqlite', '.sqlite3', '.db', '.jks'))
+                        for p in parts))
+
+def entries():
+    for entry in git('ls-tree', '-rz', 'HEAD').split(b'\0'):
+        if not entry:
+            continue
+        meta, name = entry.split(b'\t', 1)
+        mode, kind, oid = meta.decode().split()
+        path = name.decode('utf8')
+        if not selected(path):
+            continue
+        if mode not in ('100644', '100755') or kind != 'blob' or not safe_path(path):
+            raise SystemExit('Unsafe release entry: ' + path)
+        yield path, mode, oid
+
+def package():
+    # Staged and unstaged changes must not silently enter (or be missing from) releases.
+    if subprocess.run(['git', 'diff', '--quiet', 'HEAD', '--'], cwd=ROOT).returncode:
+        raise SystemExit('Commit the reviewed tracked changes before packaging; unrelated untracked files are not included.')
+    subprocess.run([sys.executable, str(ROOT/'scripts/build.py'), '--check'], check=True, cwd=ROOT)
+    out = ROOT/'dist'
+    out.mkdir(exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix='.package-', dir=out) as tmp:
+        temp = Path(tmp)
+        html = temp/(STEM+'.html')
+        archive = temp/(STEM+'-OPEN.zip')
+        html.write_bytes(git('show', 'HEAD:index.html'))
+        with zipfile.ZipFile(archive, 'w') as z:
+            for path, mode, oid in sorted(entries()):
+                info = zipfile.ZipInfo(STEM+'-OPEN/'+path)
+                info.create_system = 3
+                info.external_attr = int(mode, 8) << 16
+                z.writestr(info, git('cat-file', 'blob', oid), zipfile.ZIP_DEFLATED)
+        sums = temp/'SHA256SUMS.txt'
+        sums.write_text(''.join(hashlib.sha256(p.read_bytes()).hexdigest()+'  '+p.name+'\n'
+                                for p in (archive, html)))
+        for item in (archive, html, sums):
+            os.replace(item, out/item.name)
+    print('Verified committed artifacts in', out)
+
+if __name__ == '__main__':
+    package()

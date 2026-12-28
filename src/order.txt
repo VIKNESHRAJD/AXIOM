@@ -14,4 +14,10 @@ singularity
 navigation
 worker
 compiler
+scholar
+mentor
+architect
+tensor
+career
+lucid
 routes
