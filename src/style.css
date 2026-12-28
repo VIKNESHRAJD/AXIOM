@@ -699,3 +699,19 @@ body.dark .academia490{--ac-rose:#ff76ad;--ac-teal:#59e1ce;--ac-violet:#bf9cfb;-
 @media(max-width:580px){.geHero510{grid-template-columns:1fr;padding:22px}.geHelix510{display:none}.geHero510 h1{font-size:2.6rem}.geHero510 p{font-size:.88rem}.geCards510{grid-template-columns:1fr}.geMetric510{padding:13px}.geMap510{height:440px}.geMap510 button.geNode510{gap:3px;font-size:.61rem;padding:3px 4px}.geNode510 i{flex-basis:16px;height:16px}.geTask510 button{max-width:100px}.geLedger510 th,.geLedger510 td{padding:7px 5px}.geLedger510 th button{font-size:.75rem;min-width:94px}.gePanel510 h2{margin-bottom:15px}}
 
 .geMapLegend510 span{margin-right:9px}.geMap510.geOrbit510 button.geNode510{min-height:32px}.geMap510.geOrbit510 .geNode510 i{box-shadow:0 0 12px var(--ge-track)}
+.oracle520 .geHero510{grid-template-columns:1fr 26%;overflow:hidden}
+.orLens{width:80%;aspect-ratio:1;margin:auto;border-radius:100%;background:radial-gradient(ellipse at 32% 20%,white,transparent 17%),radial-gradient(circle at 58% 62%,#3c092f 10%,#df155f 28%,#ff94cc 45%,#b60358 58%,#fdf 72%);box-shadow:0 18px 45px #e1005838,inset 0 0 22px #ffefef;transform:rotate(-24deg)}
+.orLens:after{content:'';position:absolute;inset:35% -16%;border:2px solid #ff87ba;border-radius:100%;box-shadow:0 0 15px #ff7fb7}
+.oracle520 .gePanel510{max-width:1050px;margin:0 auto 18px;width:100%}
+.oracle520 .geSplit510{grid-template-columns:repeat(2,minmax(0,1fr))}
+.oracle520 .infTile500{margin:12px 0}
+.oracle520 summary{cursor:pointer;padding:12px 0}
+.oracle520 button[aria-pressed=true]{background:var(--soft);border-color:var(--blue);color:var(--blue)}
+.oracle520 .geAnswers510{margin-top:20px}
+.oracle520 .geAnswers510 button{line-height:1.45}
+#orExplain,#orReply{white-space:pre-wrap;line-height:1.6;background:var(--panel)}
+#orPlot{display:flex;gap:2%;align-items:end;height:235px;padding:10px;border:1px solid var(--line);border-radius:22px;margin:18px 0;background:var(--panel)}
+#orPlot>div{flex:1;min-width:0;text-align:center;font-size:.85rem}
+#orPlot i{display:block;border-radius:12px 12px 3px 3px;margin:8px auto;width:85%;max-width:100px;transition:height .22s}
+@media(max-width:850px){.oracle520 .geSplit510{grid-template-columns:1fr}.oracle520 .geHero510{grid-template-columns:1fr}.orLens{display:none}}
+@media(min-width:1201px) and (max-width:1500px){body header .topnav button{padding-inline:6px;font-size:12px}}

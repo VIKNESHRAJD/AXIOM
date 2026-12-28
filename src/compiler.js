@@ -82,7 +82,7 @@ function nxForge(work,clean,studio=false){
  }
  editor.oninput=highlight;editor.onscroll=sync;
  function finish(msg){
-  clearTimeout(timer);if(cppURL){URL.revokeObjectURL(cppURL);cppURL=null}if(frame){frame.contentWindow?.postMessage('stop','*');frame.remove()}frame=null;stop.disabled=true;run.disabled=false;log.textContent=msg;if(studio){archive43(msg);editor.readOnly=stdin.readOnly=expect.readOnly=sel.disabled=get("#nxexample").disabled=false}
+  clearTimeout(timer);if(cppURL){URL.revokeObjectURL(cppURL);cppURL=null}if(frame){frame.contentWindow?.postMessage('stop','*');frame.remove()}frame=null;stop.disabled=true;run.disabled=false;log.textContent=msg;if(studio){if(msg!=='Ready')get('#nxhelp').textContent=orDebug520(msg);archive43(msg);editor.readOnly=stdin.readOnly=expect.readOnly=sel.disabled=get("#nxexample").disabled=false}
  }
  function load(reset){
   if(lang&&!reset)drafts[lang]=[editor.value,stdin.value,expect.value];
@@ -108,6 +108,11 @@ function nxForge(work,clean,studio=false){
  starters=samples[i];load(true);bar.querySelectorAll('button').forEach(el=>el.classList.toggle('active',el===b))}
  if(!i)b.className='active';bar.append(b)})
  work.prepend(bar)
+ if(oracleTransfer520){
+  sel.value=oracleTransfer520;oracleTransfer520=null;load(true);
+  editor.value=editor.value.replace('n + 1','n').replace('i <= n','i < n');highlight();
+  work.insertAdjacentHTML('afterbegin','<button data-go="oracle">Return to Oracle</button>')
+ }
  }
 
  get('#nxfile').onclick=()=>{let a=document.createElement('a');a.download='axiom.'+({JavaScript:'js',Python:'py','C++':'cpp',SQL:'sql'})[lang];a.href=URL.createObjectURL(new Blob([editor.value],{type:'text/plain'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};

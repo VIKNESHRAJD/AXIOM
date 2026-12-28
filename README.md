@@ -7,13 +7,15 @@
 
 [Live site](https://vikneshrajd.github.io/AXIOM/) · [First experiment](docs/GUIDE.md) · [Contribute](CONTRIBUTING.md) · [Build notes](docs/RELEASE.md)
 
-This source distribution is **5.1.0** (GENOME candidate until reviewed and tagged). The hosted version can differ. Check the version in the header or browser title. The bare URL opens Home; direct hash links open individual workspaces.
+This source distribution is **5.2.0** (ORACLE candidate until reviewed and tagged). The hosted version can differ. Check the version in the header or browser title. The bare URL opens Home; direct hash links open individual workspaces.
 
 ![Three rotating course paths in the AXIOM learning universe](docs/screens/universe.png)
 
 Open [Infinity](docs/INFINITY.md) to connect the existing curriculum, labs, research and career practice.
 
 Open [Genome](docs/GENOME.md) for a personal skill map, diagnostic practice and a study sprint.
+
+See the [Oracle guide](docs/ORACLE.md) for tutoring, debugging and mock exams.
 
 ## Try it in two minutes
 
