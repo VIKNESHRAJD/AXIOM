@@ -1,0 +1,11 @@
+const fs=require('fs'),assert=require('node:assert/strict')
+const [clean,exam,hint,cases,questions]=Function('careerPrompts480', ['genome-data','genome','oracle'].map(k=>fs.readFileSync('src/'+k+'.js','utf8')).join('\n')+';return [orClean520,orExam520,orDebug520,orCases520,geQuestions510]')([])
+const id=questions[12].id
+const m=clean({log:[{id:'bad',pick:1,time:0},{id,pick:2,time:100}],papers:[{title:'x',claim:'a'.repeat(3000)}]})
+assert.equal(m.log.length,1);assert.equal(m.papers[0].claim.length,1500)
+assert.equal(exam({answers:{}},m,'all',6)[0].id,id)
+for(const t of ['core','data','ai'])assert.equal(new Set(exam({answers:{}},m,t,24)).size,24)
+assert.equal(clean({log:Array(400).fill(m.log[0])}).log.length,300)
+for(const c of cases)assert(c[3][c[4]]&&c[5].length>20)
+assert.match(hint('IndexError'),/index/);assert.match(hint('Output differs'),/boundary/)
+console.log('Oracle selection, evidence guards, scenarios and compiler hints passed')

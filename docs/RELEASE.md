@@ -1,3 +1,7 @@
+# AXIOM V5.2.0 — ORACLE (candidate)
+
+Adds local study recommendations, visual examples, compiler exercises, exams and error review, cases, research notes and interview rehearsal. See the Oracle guide for local model setup.
+
 # AXIOM V5.1.0 — GENOME
 
 See the [GENOME guide](GENOME.md). Build on INFINITY, review full CI and preserve third-party terms before tagging.
