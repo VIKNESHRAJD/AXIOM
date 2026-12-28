@@ -62,3 +62,7 @@ Home startup: bare URL, empty hash, explicit Home and Compiler links are checked
 ## ACADEMIA 4.9.0
 
 The research unit tests check reference numerical results, deterministic samples, classification ties and edge cases, matched-seed inputs, correction for multiple comparisons, and normalized storage. The browser suite opens all eight research modules, checks computed output, rejects invalid input, records results, and confirms persistence and viewport width. Real study assumptions and externally reported papers require human review.
+
+## INFINITY 5.0.0
+
+`node tests/infinity.cjs` checks destination uniqueness, journey routes, projected map geometry, limits and session accounting. The browser suite checks navigation, pinning, a journey checkbox, 3D rotation and focus session persistence.

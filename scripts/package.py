@@ -8,7 +8,7 @@ import zipfile
 from pathlib import Path, PurePosixPath
 
 ROOT = Path(__file__).resolve().parents[1]
-STEM = 'AXIOM-V4.9.0'
+STEM = 'AXIOM-V5.0.0'
 PREFIXES = ('docs/', 'src/', 'examples/', 'tests/', 'scripts/', 'assets/embedded/', '.github/')
 ROOT_FILES = {'index.html', 'LICENSE', '.gitignore', '.editorconfig',
               '.gitattributes', 'CITATION.cff', 'download-images.sh', 'assets/CREDITS.md'}

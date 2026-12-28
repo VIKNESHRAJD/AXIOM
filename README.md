@@ -7,9 +7,11 @@
 
 [Live site](https://vikneshrajd.github.io/AXIOM/) · [First experiment](docs/GUIDE.md) · [Contribute](CONTRIBUTING.md) · [Build notes](docs/RELEASE.md)
 
-This source distribution is **4.9.0** (ACADEMIA candidate until reviewed and tagged). The hosted version can differ. Check the version in the header or browser title. The bare URL opens Home; direct hash links open individual workspaces.
+This source distribution is **5.0.0** (INFINITY candidate until reviewed and tagged). The hosted version can differ. Check the version in the header or browser title. The bare URL opens Home; direct hash links open individual workspaces.
 
 ![Three rotating course paths in the AXIOM learning universe](docs/screens/universe.png)
+
+Open [Infinity](docs/INFINITY.md) to connect the existing curriculum, labs, research and career practice.
 
 ## Try it in two minutes
 
@@ -21,6 +23,7 @@ Open **index.html** from the extracted archive. In Compiler, run the Python sum 
 | Data Science | Quantum → Confidence intervals | Compare 40 simulated intervals against the mean, then open the numerical table. |
 | AI Engineering | Helix → Forward → Backpropagate → Apply update | Track one weight, prediction and mean loss. |
 | Programming | Compiler, Arena and Forge | Replay marked variables, solve challenges or query an in-memory SQL database. |
+| Connected learning | Infinity | Guided journeys, workspace constellation, searchable launchpad and local focus records. |
 | Research | Academia | Plan experiments, compute uncertainty, compare matched ablations and record reproducibility evidence. |
 | Practice | Singularity → Pulse | Pick a track, answer six questions and retry mistakes. Interviews use self-assessment. |
 

@@ -1,3 +1,7 @@
+# AXIOM V5.0.0 — INFINITY (candidate)
+
+Unified learning workspace: actual progress summaries, rotatable eight-node workspace constellation, six cross-discipline guided journeys, searchable destination launchpad, pins and explicit local focus sessions. Existing ACADEMIA, LUCID, offline runtime and legacy progress are retained. No mastery or hiring prediction is inferred from checklists or time.
+
 # AXIOM V4.9.0 — ACADEMIA (candidate)
 
 Added an offline research workspace with eight modules, numerical inference, model evaluation, paired ablation with Holm adjustment, manual literature matrix, protocol and reproducibility records. Added research export/import and integrated progress backup. Preserved LUCID and the Home route.
