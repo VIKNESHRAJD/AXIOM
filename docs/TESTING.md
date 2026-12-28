@@ -48,3 +48,7 @@ The pure planner tests exercise all three paths and four study budgets, date rol
 ## MENTOR / ARCHITECT 4.5.0
 
 `node tests/mentor-architect.cjs` checks all 18 review items, due scheduling, repeat prevention, 240 topology configurations, conservation, failures, and queue growth/drain. The existing browser matrix now visits both routes and tests saved answers, failure settings and clock controls.
+
+## TENSOR 4.7.0
+
+`node tests/tensor.cjs` checks token round trips, attention normalization and masking, convolution output shapes, finite-difference recurrent gradients, cosine symmetry, loss behaviour, state recurrence and seeded decoding. Browser tests visit all eight tabs and check persistence and viewport width.

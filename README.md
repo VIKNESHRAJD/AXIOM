@@ -7,7 +7,7 @@
 
 [Live site](https://vikneshrajd.github.io/AXIOM/) · [First experiment](docs/GUIDE.md) · [Contribute](CONTRIBUTING.md) · [Build notes](docs/RELEASE.md)
 
-This source distribution is **4.5.0** (MENTOR / ARCHITECT candidate until reviewed and tagged). The hosted version can differ. Check the version in the header or browser title.
+This source distribution is **4.7.0** (TENSOR candidate until reviewed and tagged). The hosted version can differ. Check the version in the header or browser title.
 
 ![Three rotating course paths in the AXIOM learning universe](docs/screens/universe.png)
 
@@ -77,3 +77,7 @@ Open Scholar from Home, the menu or the laboratory footer. Choose a path and an 
 ## Mentor and Architect
 
 Open `#/mentor` for adaptive review and `#/architect` for request-flow experiments. See [the learning systems notes](docs/MENTOR-ARCHITECT.md).
+
+## Tensor deep learning studio
+
+Open `#/tensor` to inspect eight numerical experiments. See [the Tensor notes](docs/TENSOR.md) for formulas, assumptions and limits.

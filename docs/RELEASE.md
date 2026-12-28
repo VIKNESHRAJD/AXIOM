@@ -1,3 +1,7 @@
+# AXIOM V4.7.0 — TENSOR
+
+Eight self-contained numerical experiments with saved parameters. See [Tensor notes](TENSOR.md). Run full CI before tagging v4.7.0.
+
 # AXIOM V4.5.0 — MENTOR / ARCHITECT
 
 Combined adaptive review and architecture simulation. Preserves SCHOLAR, curriculum and labs. See [learning systems notes](MENTOR-ARCHITECT.md).

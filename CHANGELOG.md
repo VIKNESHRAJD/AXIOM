@@ -1,3 +1,7 @@
+# AXIOM V4.7.0 — TENSOR (candidate)
+
+Added eight offline deep-learning experiments: pair merges, attention, convolution, RNN gradients, cosine similarity, optimization, input-selective state space and decoding. No pretrained models or services shipped.
+
 # AXIOM V4.5.0 — MENTOR / ARCHITECT (candidate)
 
 Merged adaptive revision, spaced review, topic accuracy and lesson recommendations with an interactive capacity, cache, failure and queue simulator. Local-only evidence and deterministic model; no production benchmarking.

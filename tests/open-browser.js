@@ -53,6 +53,16 @@ async function openSuite(){
  assert(JSON.parse(localStorage.getItem('axiom-v1')).architect450.failed===1,'Failure saved')
  await route('mentor');await route('architect')
  assert(q('#archFailure').checked,'Design reopened')
+ await route('tensor')
+ for(const id of ['tokens','attention','conv','rnn','embedding','optim','ssm','decode']){
+   q('[data-tensor-mode="'+id+'"]').click()
+   assert(q('.tensorVisual470').textContent.length>10,'Tensor '+id)
+   assert(document.documentElement.scrollWidth<=innerWidth+3,'Tensor overflow '+id)
+ }
+ q('#tensorSample').click()
+ assert(JSON.parse(localStorage.getItem('axiom-v1')).tensor470.seed===1039,'Tensor saved sample seed')
+ await route('mentor');await route('tensor')
+ assert(q('[data-tensor-mode="decode"]').getAttribute('aria-pressed')==='true','Tensor reopens')
  await route('nexus/singularity')
  assert(q('#start41'),'Pulse route')
  await route('nexus/quantum')

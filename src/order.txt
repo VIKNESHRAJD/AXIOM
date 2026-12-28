@@ -17,4 +17,5 @@ compiler
 scholar
 mentor
 architect
+tensor
 routes
